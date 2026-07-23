@@ -17,3 +17,20 @@
 !/wp-content/languages/
 !/wp-content/languages/**
 
+/wp-content/plugins/*
+!/wp-content/plugins/
+
+!/wp-content/plugins/loco-translate/
+!/wp-content/plugins/loco-translate/**
+
+!/wp-content/plugins/thim-core/
+!/wp-content/plugins/thim-core/**
+
+!/wp-content/plugins/thim-elementor-kit/
+!/wp-content/plugins/thim-elementor-kit/**
+
+!/wp-content/plugins/thim-testimonials/
+!/wp-content/plugins/thim-testimonials/**
+
+!/wp-content/plugins/wp-hotel-booking/
+!/wp-content/plugins/wp-hotel-booking/**
