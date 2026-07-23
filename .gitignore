@@ -34,3 +34,10 @@
 
 !/wp-content/plugins/wp-hotel-booking/
 !/wp-content/plugins/wp-hotel-booking/**
+
+
+/wp-content/themes/*
+!/wp-content/themes/
+
+!/wp-content/themes/sailing/
+!/wp-content/themes/sailing/**

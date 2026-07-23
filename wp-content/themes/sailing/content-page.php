@@ -1,0 +1,21 @@
+<?php
+/**
+ * The template used for displaying page content in page.php
+ *
+ * @package thim
+ */
+?>
+
+<article id="post-<?php the_ID(); ?>" <?php post_class(); ?>>
+	<div class="entry-content">
+		<?php
+		the_content();
+		wp_link_pages(
+			array(
+				'before' => '<div class="page-links">' . esc_html__( 'Pages:', 'sailing' ),
+				'after'  => '</div>',
+			)
+		);
+		?>
+	</div>
+</article><!-- #post-## -->
