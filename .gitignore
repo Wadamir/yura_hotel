@@ -29,8 +29,8 @@
 !/wp-content/plugins/thim-elementor-kit/
 !/wp-content/plugins/thim-elementor-kit/**
 
-# !/wp-content/plugins/thim-testimonials/
-# !/wp-content/plugins/thim-testimonials/**
+!/wp-content/plugins/thim-testimonials/
+!/wp-content/plugins/thim-testimonials/**
 
 # !/wp-content/plugins/wp-hotel-booking/
 # !/wp-content/plugins/wp-hotel-booking/**
