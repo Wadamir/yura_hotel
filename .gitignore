@@ -12,7 +12,7 @@
 !README.md
 
 /wp-content
-!/wp-content/*
+!/wp-content/
 
 !/wp-content/languages/
 !/wp-content/languages/**

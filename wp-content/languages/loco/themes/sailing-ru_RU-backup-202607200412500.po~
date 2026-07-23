@@ -1,0 +1,6067 @@
+# Copyright (C) 2026 sailing
+# This file is distributed under the same license as the sailing package.
+msgid ""
+msgstr ""
+"Project-Id-Version: sailing\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-03-17 04:51+0000\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:"
+"1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;"
+"esc_html_x:1,2c\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-SearchPathExcluded-0: *.js\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 && "
+"n%10<=4 &&(n%100<10||n%100 >= 20)? 1 : 2);\n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: 2026-07-20 04:11+0000\n"
+"Last-Translator: \n"
+"Language-Team: Русский\n"
+"Language: ru_RU\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.7; wp-7.0.2; php-8.3.30"
+
+#: comments.php:34, comments.php:55
+msgid "Comment navigation"
+msgstr ""
+
+#: comments.php:37, comments.php:58
+msgid "&larr; Older Comments"
+msgstr ""
+
+#: comments.php:39, comments.php:60
+msgid "Newer Comments &rarr;"
+msgstr ""
+
+#: comments.php:47
+msgctxt "comments title"
+msgid "1 Comment"
+msgid_plural "%1$s Comments"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: comments.php:68
+msgid "Comments are closed."
+msgstr ""
+
+#: comments.php:74
+msgid "Leave A Reply"
+msgstr ""
+
+#: comments.php:75
+msgid "Post Comment"
+msgstr ""
+
+#: comments.php:76, comments.php:76
+msgid "Comment"
+msgstr ""
+
+#: content-none.php:13
+msgid "Nothing Found"
+msgstr ""
+
+#: content-none.php:28
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+
+#: content-none.php:23
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+
+#: content-page.php:15, content-single.php:46
+msgid "Pages:"
+msgstr ""
+
+#: content.php:92, related-single.php:100,
+#: inc/widgets/column-post/tpl/base.php:85,
+#: inc/widgets/column-post/tpl/base.php:64
+msgid "Read More"
+msgstr ""
+
+#: footer.php:89
+msgid "Go To Top"
+msgstr ""
+
+#: functions.php:54
+msgid "Primary Menu"
+msgstr ""
+
+#: functions.php:118
+msgid "Primary Color"
+msgstr ""
+
+#: functions.php:123
+msgid "Title Color"
+msgstr ""
+
+#: functions.php:128
+msgid "Sub Title Color"
+msgstr ""
+
+#: functions.php:133, elementor-addons/elements/icon-box/icon-box.php:337,
+#: elementor-addons/elements/icon-box/icon-box.php:496
+msgid "Border Color"
+msgstr ""
+
+#: functions.php:145
+msgid "Small"
+msgstr ""
+
+#: functions.php:146
+msgid "S"
+msgstr ""
+
+#: functions.php:151, elementor-addons/elements/heading/heading.php:263,
+#: elementor-addons/elements/heading/heading.php:288,
+#: elementor-addons/elements/icon-box/icon-box.php:181,
+#: elementor-addons/elements/icon-box/icon-box.php:240,
+#: inc/widgets/heading/heading.php:108, inc/widgets/icon-box/icon-box.php:79,
+#: inc/widgets/icon-box/icon-box.php:133
+msgid "Normal"
+msgstr ""
+
+#: functions.php:152
+msgid "M"
+msgstr ""
+
+#: functions.php:157
+msgid "Large"
+msgstr ""
+
+#: functions.php:158
+msgid "L"
+msgstr ""
+
+#: functions.php:163
+msgid "Huge"
+msgstr ""
+
+#: functions.php:164
+msgid "XL"
+msgstr ""
+
+#: functions.php:188, elementor-addons/elements/list-post/list-post.php:123,
+#: inc/widgets/list-post/list-post.php:34
+msgid "Sidebar"
+msgstr ""
+
+#: functions.php:200, inc/admin/customizer-sections/header-toolbar.php:5
+msgid "Toolbar"
+msgstr ""
+
+#: functions.php:238
+msgid "Menu Left"
+msgstr ""
+
+#: functions.php:249
+msgid "Menu Right"
+msgstr ""
+
+#: functions.php:212
+msgid "Logo Left"
+msgstr ""
+
+#: functions.php:224
+msgid "Logo Right"
+msgstr ""
+
+#: functions.php:261
+msgid "Rooms Sidebar"
+msgstr ""
+
+#: functions.php:263
+msgid "Sidebar Of Rooms"
+msgstr ""
+
+#: functions.php:286, functions.php:288
+msgid "Sidebar Events"
+msgstr ""
+
+#: functions.php:299, inc/admin/customizer-sections/header-offcanvas.php:7
+msgid "Offcanvas Sidebar"
+msgstr ""
+
+#: functions.php:310
+msgid "Main Bottom"
+msgstr ""
+
+#: functions.php:321
+msgid "Footer"
+msgstr ""
+
+#: functions.php:332
+msgid "Footer Copyright"
+msgstr ""
+
+#: related-single.php:17
+msgid "Recent Blog"
+msgstr ""
+
+#: search.php:27, inc/template-tags.php:356
+msgid "Search Results for: %s"
+msgstr ""
+
+#: inc/custom-functions.php:69
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: inc/custom-functions.php:78, inc/template-tags.php:302
+msgid "Edit"
+msgstr ""
+
+#: inc/custom-functions.php:85
+msgid "Reply"
+msgstr ""
+
+#: inc/custom-functions.php:164, inc/thim-core-function.php:262
+msgid "No Padding Content"
+msgstr ""
+
+#: inc/custom-functions.php:195, inc/custom-functions.php:421,
+#: woocommerce/woocommerce.php:128,
+#: elementor-addons/elements/social/social.php:217,
+#: inc/admin/customizer-sections/hotelbooking-share.php:28,
+#: inc/widgets/social/social.php:135
+msgid "Facebook"
+msgstr ""
+
+#: inc/custom-functions.php:198, inc/custom-functions.php:424,
+#: woocommerce/woocommerce.php:131,
+#: elementor-addons/elements/social/social.php:218,
+#: inc/admin/customizer-sections/hotelbooking-share.php:46,
+#: inc/widgets/social/social.php:136
+msgid "Twitter"
+msgstr ""
+
+#: inc/custom-functions.php:201, inc/custom-functions.php:430,
+#: woocommerce/woocommerce.php:137,
+#: elementor-addons/elements/social/social.php:220,
+#: inc/admin/customizer-sections/hotelbooking-share.php:64,
+#: inc/widgets/social/social.php:138
+msgid "Google Plus"
+msgstr ""
+
+#: inc/custom-functions.php:204, inc/custom-functions.php:427,
+#: woocommerce/woocommerce.php:134,
+#: elementor-addons/elements/social/social.php:221,
+#: inc/admin/customizer-sections/hotelbooking-share.php:82,
+#: inc/widgets/social/social.php:139
+msgid "Pinterest"
+msgstr ""
+
+#: inc/custom-functions.php:288, inc/custom-functions.php:288,
+#: elementor-addons/elements/tour/tour.php:56, inc/widgets/tour/tour.php:27
+msgid "Name"
+msgstr ""
+
+#: inc/custom-functions.php:289, inc/custom-functions.php:289,
+#: thim-elementor-kit/login-popup/login-popup.php:576,
+#: wp-hotel-booking/checkout/customer-new.php:110
+msgid "Email"
+msgstr ""
+
+#: inc/custom-functions.php:290, inc/custom-functions.php:290
+msgid "Website"
+msgstr ""
+
+#: inc/custom-functions.php:363
+msgid "Thim Widget"
+msgstr ""
+
+#: inc/custom-functions.php:377
+msgid "Parallax"
+msgstr ""
+
+#: inc/custom-functions.php:380
+msgid "If enabled, the background image will have a parallax effect."
+msgstr ""
+
+#: inc/custom-functions.php:587,
+#: wp-hotel-booking/content-single-room-v2.php:116
+msgid "Explore other options"
+msgstr ""
+
+#: inc/custom-functions.php:758, inc/custom-functions.php:758
+msgid "404 Error"
+msgstr ""
+
+#: inc/custom-functions.php:756, inc/custom-functions.php:756
+msgid "Search results for:"
+msgstr ""
+
+#: inc/custom-functions.php:753, inc/custom-functions.php:753
+msgid "Page"
+msgstr ""
+
+#: inc/custom-functions.php:750
+msgid "Author"
+msgstr ""
+
+#: inc/custom-functions.php:747, inc/custom-functions.php:821,
+#: inc/custom-functions.php:822, inc/custom-functions.php:813,
+#: inc/custom-functions.php:815, inc/custom-functions.php:817,
+#: inc/template-tags.php:358
+msgid "Archives"
+msgstr ""
+
+#: inc/custom-functions.php:788, inc/custom-functions.php:788
+msgid "Home"
+msgstr ""
+
+#: inc/custom-functions.php:936, inc/custom-functions.php:971
+msgid "Invalid nonce."
+msgstr ""
+
+#: inc/tax-meta.php:14
+msgid "Category Meta Box"
+msgstr ""
+
+#: inc/tax-meta.php:37
+msgid "Custom Heading "
+msgstr ""
+
+#: inc/tax-meta.php:42
+msgid "Background Image Heading"
+msgstr ""
+
+#: inc/template-tags.php:43, wp-hotel-booking/wp-hotel-booking.php:265
+msgid "Prev"
+msgstr ""
+
+#: inc/template-tags.php:44, wp-hotel-booking/wp-hotel-booking.php:266
+msgid "Next"
+msgstr ""
+
+#: inc/template-tags.php:78
+msgid "Post navigation"
+msgstr ""
+
+#: inc/template-tags.php:82
+msgctxt "Previous post link"
+msgid "<span class=\"meta-nav\">&larr;</span>&nbsp;%title"
+msgstr ""
+
+#: inc/template-tags.php:83
+msgctxt "Next post link"
+msgid "%title&nbsp;<span class=\"meta-nav\">&rarr;</span>"
+msgstr ""
+
+#: inc/template-tags.php:114
+msgid "0 Comment"
+msgstr ""
+
+#: inc/template-tags.php:114, inc/template-tags.php:298
+msgid "1 Comment"
+msgstr ""
+
+#: inc/template-tags.php:114, inc/template-tags.php:152
+msgid "% comments"
+msgstr ""
+
+#: inc/template-tags.php:126
+msgid "Post by"
+msgstr ""
+
+#: inc/template-tags.php:124
+msgid "By"
+msgstr ""
+
+#: inc/template-tags.php:141
+msgid "on"
+msgstr ""
+
+#: inc/template-tags.php:152
+msgid "0 comment"
+msgstr ""
+
+#: inc/template-tags.php:152
+msgid "1 comment"
+msgstr ""
+
+#. translators: %s: post date
+#: inc/template-tags.php:234
+msgid "%1$s Posted on %2$s %3$s"
+msgstr ""
+
+#: inc/template-tags.php:261
+msgctxt "post date"
+msgid "Posted on %s"
+msgstr ""
+
+#: inc/template-tags.php:266
+msgctxt "post author"
+msgid "by %s"
+msgstr ""
+
+#. translators: used between list items, there is a space after the comma
+#: inc/template-tags.php:284, inc/template-tags.php:290
+msgid ", "
+msgstr ""
+
+#: inc/template-tags.php:286
+msgid "Posted in %1$s"
+msgstr ""
+
+#: inc/template-tags.php:292
+msgid "Tagged %1$s"
+msgstr ""
+
+#: inc/template-tags.php:298
+msgid "Leave a comment"
+msgstr ""
+
+#: inc/template-tags.php:298
+msgid "% Comments"
+msgstr ""
+
+#: inc/template-tags.php:354
+msgid "%1$s: %2$s"
+msgstr ""
+
+#: inc/template-tags.php:350
+msgid "Archives: %s"
+msgstr ""
+
+#: inc/template-tags.php:348
+msgctxt "post format archive title"
+msgid "Chats"
+msgstr ""
+
+#: inc/template-tags.php:346
+msgctxt "post format archive title"
+msgid "Audio"
+msgstr ""
+
+#: inc/template-tags.php:344
+msgctxt "post format archive title"
+msgid "Statuses"
+msgstr ""
+
+#: inc/template-tags.php:342
+msgctxt "post format archive title"
+msgid "Links"
+msgstr ""
+
+#: inc/template-tags.php:340
+msgctxt "post format archive title"
+msgid "Quotes"
+msgstr ""
+
+#: inc/template-tags.php:338
+msgctxt "post format archive title"
+msgid "Videos"
+msgstr ""
+
+#: inc/template-tags.php:336
+msgctxt "post format archive title"
+msgid "Images"
+msgstr ""
+
+#: inc/template-tags.php:334
+msgctxt "post format archive title"
+msgid "Galleries"
+msgstr ""
+
+#: inc/template-tags.php:332
+msgctxt "post format archive title"
+msgid "Asides"
+msgstr ""
+
+#: inc/template-tags.php:330
+msgid "Day: %s"
+msgstr ""
+
+#: inc/template-tags.php:330
+msgctxt "daily archives date format"
+msgid "F j, Y"
+msgstr ""
+
+#: inc/template-tags.php:328
+msgid "Month: %s"
+msgstr ""
+
+#: inc/template-tags.php:328
+msgctxt "monthly archives date format"
+msgid "F Y"
+msgstr ""
+
+#: inc/template-tags.php:326
+msgid "Year: %s"
+msgstr ""
+
+#: inc/template-tags.php:326
+msgctxt "yearly archives date format"
+msgid "Y"
+msgstr ""
+
+#: inc/template-tags.php:324
+msgid "Author: %s"
+msgstr ""
+
+#: inc/template-tags.php:322, inc/template-tags.php:320
+msgid "%s"
+msgstr ""
+
+#: inc/template-tags.php:518
+msgid "Show %1$s - %2$s of %3$s"
+msgstr ""
+
+#: inc/template-tags.php:513
+msgid "Show last post of %s results"
+msgstr ""
+
+#: inc/template-tags.php:502
+msgid "Show only one result"
+msgstr ""
+
+#: inc/template-tags.php:499
+msgid "No post found!"
+msgstr ""
+
+#: inc/template-tags.php:500
+msgid "There are no available post!"
+msgstr ""
+
+#: inc/template-tags.php:573
+msgid "Sort by"
+msgstr ""
+
+#: inc/template-tags.php:582, wp-hotel-booking/search/v2/sort-by.php:7
+msgid "Default (Newest)"
+msgstr ""
+
+#: inc/template-tags.php:589, wp-hotel-booking/search/v2/sort-by.php:8
+msgid "Oldest"
+msgstr ""
+
+#: inc/template-tags.php:596, wp-hotel-booking/search/v2/sort-by.php:9
+msgid "A to Z"
+msgstr ""
+
+#: inc/template-tags.php:603, wp-hotel-booking/search/v2/sort-by.php:10
+msgid "Z to A"
+msgstr ""
+
+#: inc/thim-core-function.php:44
+msgid "Sailing"
+msgstr ""
+
+#: inc/thim-core-function.php:57
+msgid "Coming Soon Mode Options"
+msgstr ""
+
+#: inc/thim-core-function.php:61
+msgid "Logo Page"
+msgstr ""
+
+#: inc/thim-core-function.php:64
+msgid "Upload your logo"
+msgstr ""
+
+#: inc/thim-core-function.php:67
+msgid "Cover Color"
+msgstr ""
+
+#: inc/thim-core-function.php:71
+msgid "Black"
+msgstr ""
+
+#: inc/thim-core-function.php:72
+msgid "Blue"
+msgstr ""
+
+#: inc/thim-core-function.php:73
+msgid "Green"
+msgstr ""
+
+#: inc/thim-core-function.php:74
+msgid "Orange"
+msgstr ""
+
+#: inc/thim-core-function.php:75
+msgid "Red"
+msgstr ""
+
+#: inc/thim-core-function.php:88, inc/widgets/icon-box/icon-box.php:439
+msgid ""
+"Select an uploaded video in mp4 format. Other formats, such as webm and ogv "
+"will work in some browsers. You can use an online service such as <a "
+"href='http://video.online-convert.com/convert-to-mp4' target='_blank'>online-"
+"convert.com</a> to convert your videos to mp4."
+msgstr ""
+
+#: inc/thim-core-function.php:91,
+#: elementor-addons/elements/icon-box/icon-box.php:328,
+#: inc/admin/customizer-sections/footer-copyright.php:68,
+#: inc/admin/customizer-sections/header-offcanvas.php:71,
+#: inc/admin/customizer-sections/header-offcanvas.php:72,
+#: inc/widgets/button/button.php:60
+msgid "Text Color"
+msgstr ""
+
+#: inc/thim-core-function.php:96
+msgid "Date Option"
+msgstr ""
+
+#: inc/thim-core-function.php:99
+msgid "Choose a date"
+msgstr ""
+
+#: inc/thim-core-function.php:103
+msgid "Title From"
+msgstr ""
+
+#: inc/thim-core-function.php:106
+msgid "Register now and be among the first to know more."
+msgstr ""
+
+#: inc/thim-core-function.php:109
+msgid "ShortCode Form"
+msgstr ""
+
+#: inc/thim-core-function.php:114
+msgid "Copyright Text"
+msgstr ""
+
+#: inc/thim-core-function.php:144
+msgid "Product Setting"
+msgstr ""
+
+#: inc/thim-core-function.php:148
+msgid "Select Loop Item"
+msgstr ""
+
+#: inc/thim-core-function.php:151, wp-hotel-booking/wp-hotel-booking.php:940,
+#: elementor-addons/elements/heading/heading.php:229,
+#: elementor-addons/elements/hotel-room/hotel-room.php:79,
+#: elementor-addons/elements/icon-box/icon-box.php:81,
+#: elementor-addons/elements/single-post/single-post.php:46,
+#: elementor-addons/elements/social/social.php:199,
+#: inc/admin/customizer-sections/footer-copyright.php:49,
+#: inc/admin/customizer-sections/woocommerce-archive.php:138,
+#: inc/widgets/heading/heading.php:78,
+#: inc/widgets/hotel-room/hotel-room.php:27,
+#: inc/widgets/icon-box/icon-box.php:48,
+#: inc/widgets/single-post/single-post.php:20,
+#: inc/widgets/social/social.php:172
+msgid "Default"
+msgstr ""
+
+#: inc/thim-core-function.php:171
+msgid "Custom Title and Subtitle"
+msgstr ""
+
+#: inc/thim-core-function.php:178
+msgid "Hide Title and Subtitle"
+msgstr ""
+
+#: inc/thim-core-function.php:186,
+#: inc/admin/customizer-sections/blog-frontpage.php:167,
+#: inc/admin/customizer-sections/blog-postpage.php:167
+msgid "Custom Title"
+msgstr ""
+
+#: inc/thim-core-function.php:189
+msgid "Leave empty to use post title"
+msgstr ""
+
+#: inc/thim-core-function.php:194,
+#: elementor-addons/elements/icon-box/icon-box.php:53,
+#: inc/widgets/icon-box/icon-box.php:29
+msgid "Color Title"
+msgstr ""
+
+#: inc/thim-core-function.php:201
+msgid "Subtitle"
+msgstr ""
+
+#: inc/thim-core-function.php:208
+msgid "Color Subtitle"
+msgstr ""
+
+#: inc/thim-core-function.php:215
+msgid "Hide Breadcrumbs"
+msgstr ""
+
+#: inc/thim-core-function.php:223,
+#: elementor-addons/elements/info-sale/info-sale.php:56,
+#: elementor-addons/elements/search-room/search-room.php:82,
+#: inc/admin/customizer-sections/general-styling-pattern.php:67,
+#: inc/widgets/info-sale/info-sale.php:33,
+#: inc/widgets/search-room/search-room.php:50
+msgid "Background Image"
+msgstr ""
+
+#: inc/thim-core-function.php:231,
+#: inc/admin/customizer-sections/header-mainmenu.php:29,
+#: inc/admin/customizer-sections/header-offcanvas.php:48,
+#: inc/admin/customizer-sections/header-offcanvas.php:49,
+#: inc/widgets/search-room/search-room.php:41
+msgid "Background color"
+msgstr ""
+
+#: inc/thim-core-function.php:242
+msgid "Use Custom Layout"
+msgstr ""
+
+#: inc/thim-core-function.php:249
+msgid "Select Layout"
+msgstr ""
+
+#: page-templates/comingsoon.php:3
+msgid "Coming Soon Mode"
+msgstr ""
+
+#: page-templates/homepage.php:3,
+#: elementor-addons/elements/list-post/list-post.php:122,
+#: inc/widgets/list-post/list-post.php:33
+msgid "Home Page"
+msgstr ""
+
+#: page-templates/homepagenew.php:3
+msgid "Home Page New"
+msgstr ""
+
+#: woocommerce/content-single-product-lightbox.php:79
+msgid "View Detail"
+msgstr ""
+
+#: woocommerce/woocommerce.php:125,
+#: wp-events-manager/content-single-event.php:91
+msgid "Share"
+msgstr ""
+
+#: woocommerce/woocommerce.php:279,
+#: elementor-addons/elements/column-post/column-post.php:39,
+#: elementor-addons/elements/list-post/list-post.php:39,
+#: inc/widgets/gallery/tpl/base.php:17
+msgid "All"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:19
+msgid "Happening"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:20
+msgid "Upcoming"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:21,
+#: wp-events-manager/loop/booking-form.php:95
+msgid "Expired"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:174
+msgid "Days"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:182
+msgid "Hours"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:191
+msgid "Minutes"
+msgstr ""
+
+#: wp-events-manager/archive-event.php:200
+msgid "Seconds"
+msgstr ""
+
+#: wp-events-manager/content-single-event.php:50
+msgid "start event"
+msgstr ""
+
+#: wp-events-manager/content-single-event.php:54
+msgid "Start Time"
+msgstr ""
+
+#: wp-events-manager/content-single-event.php:64
+msgid "Finish Time"
+msgstr ""
+
+#: wp-events-manager/content-single-event.php:75,
+#: wp-hotel-booking/checkout/customer-new.php:56,
+#: elementor-addons/elements/google-map/google-map.php:83,
+#: inc/widgets/google-map/google-map.php:36
+msgid "Address"
+msgstr ""
+
+#: wp-events-manager/pagination.php:24
+msgid "Load more"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:195,
+#: wp-hotel-booking/wp-hotel-booking.php:430
+msgid "%s Adult"
+msgid_plural "%s Adults"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:215,
+#: wp-hotel-booking/wp-hotel-booking.php:442
+msgid "%s Child"
+msgid_plural "%s Children"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:321,
+#: thim-elementor-kit/login-popup/login-popup.php:564,
+#: thim-elementor-kit/login-popup/login-popup.php:581
+msgid "Register"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:333,
+#: wp-hotel-booking/loop/price.php:36, wp-hotel-booking/search/loop.php:57
+msgid "Price:"
+msgstr "Цена:"
+
+#: wp-hotel-booking/wp-hotel-booking.php:385,
+#: wp-hotel-booking/wp-hotel-booking.php:372,
+#: wp-hotel-booking/wp-hotel-booking.php:359,
+#: wp-hotel-booking/loop/price.php:51, wp-hotel-booking/loop/price.php:46,
+#: wp-hotel-booking/loop/price.php:40
+msgid "night"
+msgstr "ночь"
+
+#: wp-hotel-booking/wp-hotel-booking.php:691
+msgid "WP Hotel Booking Update Required"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:697
+msgid "Please update WP Hotel Booking plugin to version 2.2.4"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:705
+msgid " (Current version: %s)"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:718
+msgid "Update Now"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:727
+msgid "Manage Plugins"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:736
+msgid "Dismiss"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:868
+msgid "Similar rooms"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:949
+msgid "Room Template"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:955
+msgid "Loop Item Template"
+msgstr ""
+
+#: wp-hotel-booking/wp-hotel-booking.php:960
+msgid ""
+"Select a custom loop item template for this room. Leave as \"Default\" to "
+"use the theme default template."
+msgstr ""
+
+#: elementor-addons/inc/helper.php:53
+msgid "Sailing Elementor"
+msgstr ""
+
+#: inc/admin/customize-options.php:36,
+#: inc/admin/customizer-sections/general-logo.php:8
+msgid "Logo"
+msgstr ""
+
+#: inc/data/demos.php:5, inc/data/demos.php:182
+msgid "Mediterranean Beach Hotel"
+msgstr ""
+
+#: inc/data/demos.php:27, inc/data/demos.php:203
+msgid "Island Retreat"
+msgstr ""
+
+#: inc/data/demos.php:49, inc/data/demos.php:224
+msgid "Boutique Resort"
+msgstr ""
+
+#: inc/data/demos.php:71, inc/data/demos.php:245
+msgid "Tropical Bungalow"
+msgstr ""
+
+#: inc/data/demos.php:93, inc/data/demos.php:266
+msgid "Beach House"
+msgstr ""
+
+#: inc/data/demos.php:115, inc/data/demos.php:287
+msgid "Modern Villa"
+msgstr ""
+
+#: inc/data/demos.php:137, inc/data/demos.php:308
+msgid "Hotel & Marina Club"
+msgstr ""
+
+#: inc/data/demos.php:159, inc/data/demos.php:329
+msgid "RTL"
+msgstr ""
+
+#: inc/data/demos.php:350
+msgid "Classic Hotel"
+msgstr ""
+
+#: inc/data/demos.php:365
+msgid "Beach Resort & Spa"
+msgstr ""
+
+#: inc/data/demos.php:381
+msgid "Mountain Hotel"
+msgstr ""
+
+#: inc/header/header_v3.php:52
+msgid "Hit enter to search or ESC to close"
+msgstr ""
+
+#: inc/templates/heading-top.php:164,
+#: inc/admin/customizer-sections/hotelbooking.php:11
+msgid "Hotel Booking"
+msgstr ""
+
+#: inc/templates/heading-top.php:170,
+#: inc/admin/customizer-sections/hotelbooking-single.php:93
+msgid "Single Room Title"
+msgstr ""
+
+#: inc/templates/heading-top.php:236
+msgid "Page title"
+msgstr ""
+
+#: inc/templates/heading-top.php:266
+msgid "Blog"
+msgstr ""
+
+#: inc/widgets/widgets.php:73
+msgid "Extra Class"
+msgstr ""
+
+#: thim-elementor-kit/login-popup/login-popup.php:554,
+#: thim-elementor-kit/login-popup/login-popup.php:574,
+#: thim-elementor-kit/login-popup/login-popup.php:578
+msgid "Username"
+msgstr ""
+
+#: thim-elementor-kit/login-popup/login-popup.php:556
+msgid "Password"
+msgstr ""
+
+#: thim-elementor-kit/login-popup/login-popup.php:559,
+#: thim-elementor-kit/login-popup/login-popup.php:585
+msgid "Login"
+msgstr ""
+
+#: thim-elementor-kit/login-popup/login-popup.php:563
+msgid "Not a member?"
+msgstr ""
+
+#: thim-elementor-kit/login-popup/login-popup.php:571
+msgid "Register a new account"
+msgstr ""
+
+#: thim-elementor-kit/login-popup/login-popup.php:584
+msgid "Already have an account? "
+msgstr ""
+
+#: woocommerce/loop/pagination.php:33,
+#: inc/admin/customizer-sections/woocommerce-archive.php:139
+msgid "Load More"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:18
+msgid "Buy Ticket"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:26
+msgid "Total Slots"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:30
+msgid "Booked Slots"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:34
+msgid "Cost"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:36
+msgid "/Slot"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:36,
+#: wp-events-manager/loop/register.php:68
+msgid "Free"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:47,
+#: wp-events-manager/loop/booking-form.php:41,
+#: wp-hotel-booking/cart/cart.php:63
+msgid "Quantity"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:60
+msgid "Pay with"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:83
+msgid "You must set payment setting!"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:109
+msgid "Book Now"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:102
+msgid "Login Now"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:105
+msgid "You must login to our site to book this event!"
+msgstr ""
+
+#: wp-events-manager/loop/booking-form.php:98
+msgid "Sold Out"
+msgstr ""
+
+#: wp-events-manager/loop/register.php:20
+msgid "Date & Time:"
+msgstr ""
+
+#: wp-events-manager/loop/register.php:39
+msgid "Venue:"
+msgstr ""
+
+#: wp-events-manager/loop/register.php:52
+msgid "Slot:"
+msgstr ""
+
+#: wp-events-manager/loop/register.php:58
+msgid "Total Slot:"
+msgstr ""
+
+#: wp-events-manager/loop/register.php:63
+msgid "Booked Slot:"
+msgstr ""
+
+#: wp-events-manager/loop/register.php:68
+msgid "Cost:"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:648
+msgid "Your cart is empty"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:653
+msgid "Looks like you haven't added any rooms yet. Start exploring our rooms!"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:662
+msgid "Browse Rooms"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:53
+msgid "Room"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:58,
+#: elementor-addons/elements/tour/tour.php:89, inc/widgets/tour/tour.php:42
+msgid "Price"
+msgstr "Цена"
+
+#: wp-hotel-booking/cart/cart.php:71
+msgid "Deposit Payment"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:79,
+#: wp-hotel-booking/checkout/checkout.php:347
+msgid "Sub total"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:150
+msgid "Remove this item"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:197,
+#: wp-hotel-booking/checkout/checkout.php:193
+msgid "Date:"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:214,
+#: wp-hotel-booking/checkout/checkout.php:208
+msgid "Details:"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:220,
+#: wp-hotel-booking/checkout/checkout.php:212
+msgid "Room: %d"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:228,
+#: wp-hotel-booking/checkout/checkout.php:216
+msgid "Adults: %d"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:240,
+#: wp-hotel-booking/checkout/checkout.php:224
+msgid "Children: %d"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:284
+msgid "Extra Services:"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:355
+msgid "Room quantity"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:474
+msgid "Cart Total"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:481,
+#: wp-hotel-booking/checkout/checkout.php:153
+msgid "Subtotal"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:509
+msgid "Extra Services"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:528,
+#: wp-hotel-booking/checkout/checkout.php:364,
+#: wp-hotel-booking/checkout/thank-you.php:108
+msgid "Tax"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:535,
+#: wp-hotel-booking/checkout/checkout.php:371
+msgid "included"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:590,
+#: wp-hotel-booking/checkout/checkout.php:397,
+#: wp-hotel-booking/checkout/thank-you.php:57
+msgid "Total"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:606,
+#: wp-hotel-booking/checkout/thank-you.php:134
+msgid "Advance Payment"
+msgstr ""
+
+#: wp-hotel-booking/cart/cart.php:629
+msgid "Proceed to Checkout"
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:78
+msgid "Have a coupon?"
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:82
+msgid "Click here to enter your code"
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:50
+msgid ""
+"You have to <strong><a href=\"%1$s\">login</a></strong> or <strong><a "
+"href=\"%2$s\">register</a></strong> to checkout."
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:139
+msgid "Your order"
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:148
+msgid "Product"
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:262
+msgid "Extra services:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:448
+msgid "I agree with "
+msgstr ""
+
+#: wp-hotel-booking/checkout/checkout.php:463
+msgid "Place order"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:25
+msgid "Billing detail"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:30,
+#: elementor-addons/elements/column-post/column-post.php:107,
+#: elementor-addons/elements/google-map/google-map.php:45,
+#: elementor-addons/elements/icon-box/icon-box.php:43,
+#: elementor-addons/elements/icon-box/icon-box.php:45,
+#: elementor-addons/elements/list-post/list-post.php:134,
+#: elementor-addons/elements/list-post/list-post.php:136,
+#: elementor-addons/elements/list-post/list-post.php:221,
+#: elementor-addons/elements/list-video/list-video.php:120,
+#: elementor-addons/elements/main-slider/main-slider.php:53,
+#: elementor-addons/elements/main-slider/main-slider.php:55,
+#: elementor-addons/elements/mini-cart-room/mini-cart-room.php:43,
+#: elementor-addons/elements/mini-cart-room/mini-cart-room.php:45,
+#: elementor-addons/elements/search-room/search-room.php:57,
+#: elementor-addons/elements/search-room/search-room.php:59,
+#: elementor-addons/elements/shortcode/shortcode.php:43,
+#: elementor-addons/elements/shortcode/shortcode.php:45,
+#: elementor-addons/elements/single-post/single-post.php:56,
+#: elementor-addons/elements/single-post/single-post.php:58,
+#: elementor-addons/elements/social/social.php:43,
+#: elementor-addons/elements/testimonials/testimonials.php:60,
+#: elementor-addons/elements/testimonials/testimonials.php:62,
+#: elementor-addons/elements/video/video.php:57,
+#: elementor-addons/elements/video/video.php:59,
+#: inc/widgets/column-post/column-post.php:47,
+#: inc/widgets/feature/feature.php:24,
+#: inc/widgets/google-map/google-map.php:17,
+#: inc/widgets/icon-box/icon-box.php:22,
+#: inc/widgets/list-html/list-html.php:24,
+#: inc/widgets/list-post/list-post.php:45,
+#: inc/widgets/list-post/list-post.php:120,
+#: inc/widgets/main-slider/main-slider.php:25,
+#: inc/widgets/mini-cart-room/mini-cart-room.php:18,
+#: inc/widgets/search-room/search-room.php:32,
+#: inc/widgets/shortcode/shortcode.php:18,
+#: inc/widgets/single-post/single-post.php:30,
+#: inc/widgets/social/social.php:20, inc/widgets/video/video.php:34
+msgid "Title"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:38
+msgid "First name"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:43
+msgid "First name *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:47
+msgid "Last name"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:52
+msgid "Last name*"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:61
+msgid "Address *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:65
+msgid "City"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:70
+msgid "City *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:76
+msgid "Postal Code"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:81
+msgid "Postal code *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:85
+msgid "Country"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:93
+msgid "Country *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:101
+msgid "Phone"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:106
+msgid "Phone Number *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:115
+msgid "Email address *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:119
+msgid "State"
+msgstr ""
+
+#: wp-hotel-booking/checkout/customer-new.php:124
+msgid "State *"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:227,
+#: wp-hotel-booking/checkout/thank-you.php:222
+msgid "Booking invalid"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:33
+msgid ""
+"Thank you! Your booking has been placed. We will contact you to confirm "
+"about the booking soon."
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:39
+msgid "Booking %s"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:41
+msgid "Date %s"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:48
+msgid "Booking Items"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:53
+msgid "Item"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:54
+msgid "Check in - Checkout"
+msgstr "Заезд - Выезд"
+
+#: wp-hotel-booking/checkout/thank-you.php:55
+msgid "Night"
+msgstr "Ночь"
+
+#: wp-hotel-booking/checkout/thank-you.php:56
+msgid "Qty"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:102
+msgid "Sub Total"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:114
+msgid "Grand Total"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:150
+msgid "Title:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:155
+msgid "First Name:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:160
+msgid "Last Name:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:165
+msgid "Address:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:170
+msgid "City:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:175
+msgid "State:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:180
+msgid "Postal Code:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:185
+msgid "Country:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:190
+msgid "Phone:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:195
+msgid "Email:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:202
+msgid "Booking Notes:"
+msgstr ""
+
+#: wp-hotel-booking/checkout/thank-you.php:212
+msgid "Payment Instruction"
+msgstr ""
+
+#: wp-hotel-booking/loop/mini-cart-loop.php:39,
+#: wp-hotel-booking/search/loop.php:68
+msgid "Quantity: "
+msgstr ""
+
+#: wp-hotel-booking/loop/mini-cart-loop.php:48
+msgid "Price: "
+msgstr "Цена:"
+
+#: wp-hotel-booking/loop/price.php:61
+msgid "More Info"
+msgstr ""
+
+#: wp-hotel-booking/loop/rating.php:24,
+#: wp-hotel-booking/single-room/review.php:60
+msgid "Rated %d out of 5"
+msgstr ""
+
+#: wp-hotel-booking/search/loop.php:36
+msgid "img"
+msgstr ""
+
+#: wp-hotel-booking/search/loop.php:49
+msgid "Capacity:"
+msgstr ""
+
+#: wp-hotel-booking/search/loop.php:53
+msgid "Max Children:"
+msgstr ""
+
+#: wp-hotel-booking/search/loop.php:62
+msgid "(View price breakdown)"
+msgstr ""
+
+#: wp-hotel-booking/search/loop.php:75
+msgid "Select"
+msgstr ""
+
+#: wp-hotel-booking/search/loop.php:92
+msgid "Select this room"
+msgstr ""
+
+#: wp-hotel-booking/search/search-form.php:48,
+#: wp-hotel-booking/search/search.php:38, wp-hotel-booking/search/search.php:42
+msgid "Arrival Date"
+msgstr ""
+
+#: wp-hotel-booking/search/search-form.php:56,
+#: wp-hotel-booking/search/search.php:47, wp-hotel-booking/search/search.php:51
+msgid "Departure Date"
+msgstr ""
+
+#: wp-hotel-booking/search/search-form.php:68,
+#: wp-hotel-booking/search/search.php:56, wp-hotel-booking/search/search.php:64
+msgid "Adults"
+msgstr ""
+
+#: wp-hotel-booking/search/search-form.php:87,
+#: wp-hotel-booking/search/search.php:76,
+#: wp-hotel-booking/search/search.php:84,
+#: inc/widgets/search-room/tpl/default.php:97
+msgid "Children"
+msgstr ""
+
+#: wp-hotel-booking/search/search-form.php:103,
+#: wp-hotel-booking/search/search.php:98
+msgid "Check Availability"
+msgstr "Проверить доступность"
+
+#: wp-hotel-booking/search/search.php:32
+msgid "Search your room"
+msgstr ""
+
+#: wp-hotel-booking/search/select-extra.php:94,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:95
+msgid "There is no extra option of this room"
+msgstr ""
+
+#: wp-hotel-booking/search/select-extra.php:101,
+#: wp-hotel-booking/search/select-extra.php:86,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:102,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:87
+msgid "Back to search"
+msgstr ""
+
+#: wp-hotel-booking/search/select-extra.php:103,
+#: wp-hotel-booking/search/select-extra.php:88,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:104,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:89
+msgid "Next step"
+msgstr ""
+
+#: wp-hotel-booking/search/select-extra.php:33,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:33
+msgid "Optional Extras"
+msgstr ""
+
+#: wp-hotel-booking/search/select-extra.php:71,
+#: wp-hotel-booking/search/v2/select-extra-v2.php:72
+msgid "Package"
+msgstr ""
+
+#: wp-hotel-booking/single-room/details.php:27,
+#: elementor-addons/elements/main-slider/main-slider.php:63,
+#: elementor-addons/elements/main-slider/main-slider.php:65,
+#: elementor-addons/elements/main-slider/main-slider.php:66,
+#: elementor-addons/elements/testimonials/testimonials.php:73,
+#: elementor-addons/elements/testimonials/testimonials.php:75,
+#: elementor-addons/elements/testimonials/testimonials.php:88,
+#: elementor-addons/elements/video/video.php:80,
+#: elementor-addons/elements/video/video.php:82,
+#: inc/widgets/icon-box/icon-box.php:110,
+#: inc/widgets/main-slider/main-slider.php:30, inc/widgets/video/video.php:48
+msgid "Description"
+msgstr ""
+
+#: wp-hotel-booking/single-room/details.php:45
+msgid "Additional Information"
+msgstr ""
+
+#: wp-hotel-booking/single-room/details.php:53
+msgid "FAQS"
+msgstr ""
+
+#: wp-hotel-booking/single-room/details.php:62
+msgid "Room Rules"
+msgstr ""
+
+#: wp-hotel-booking/single-room/related-room.php:36
+msgid "Other Rooms"
+msgstr ""
+
+#: wp-hotel-booking/single-room/review.php:45
+msgid "Your comment is awaiting approval"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:17, inc/widgets/box/box.php:7
+msgid "Thim: Box Image"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:40
+msgid "Box Settings"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:47,
+#: elementor-addons/elements/heading/heading.php:47,
+#: elementor-addons/elements/hotel-room/hotel-room.php:76,
+#: elementor-addons/elements/hotel-room/hotel-room.php:91,
+#: elementor-addons/elements/search-room/search-room.php:44
+msgid "Select Box Style Image"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:50, inc/widgets/box/box.php:20
+msgid "Style Two Image"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:51, inc/widgets/box/box.php:21
+msgid "Style One Image"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:60, inc/widgets/box/box.php:32
+msgid "Image Left"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:74, inc/widgets/box/box.php:41
+msgid "Image Right"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:88,
+#: elementor-addons/elements/button/button.php:68, inc/widgets/box/box.php:50,
+#: inc/widgets/button/button.php:36
+msgid "Image Icon"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:102,
+#: elementor-addons/elements/box/box.php:104, inc/widgets/box/box.php:59
+msgid "Small Text Box Image"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:115,
+#: elementor-addons/elements/box/box.php:117, inc/widgets/box/box.php:68
+msgid "Heading Text Box Image"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:128,
+#: elementor-addons/elements/hotel-room/hotel-room.php:241,
+#: inc/widgets/box/box.php:77, inc/widgets/hotel-room/hotel-room.php:188
+msgid "Image Background"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:148,
+#: elementor-addons/elements/gallery-images/gallery-images.php:125,
+#: elementor-addons/elements/single-images/single-images.php:65,
+#: inc/widgets/box/box.php:87,
+#: inc/widgets/gallery-images/gallery-images.php:45,
+#: inc/widgets/single-images/single-images.php:30
+msgid "Image Link"
+msgstr ""
+
+#: elementor-addons/elements/box/box.php:150,
+#: elementor-addons/elements/button/button.php:55,
+#: elementor-addons/elements/copyright/copyright.php:78,
+#: elementor-addons/elements/heading/heading.php:193,
+#: elementor-addons/elements/hotel-room/hotel-room.php:186,
+#: elementor-addons/elements/icon-box/icon-box.php:279,
+#: elementor-addons/elements/list-post/list-post.php:258,
+#: elementor-addons/elements/single-images/single-images.php:67,
+#: elementor-addons/elements/video/video.php:150
+msgid "https://your-link.com"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:17,
+#: inc/widgets/button/button.php:7
+msgid "Thim: Button"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:36
+msgid "Button Settings"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:43
+msgid "Text Button"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:45,
+#: inc/widgets/button/button.php:18
+msgid "Button Text"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:53,
+#: elementor-addons/elements/icon-box/icon-box.php:277,
+#: elementor-addons/elements/info-sale/info-sale.php:121,
+#: elementor-addons/elements/list-video/list-video.php:105,
+#: elementor-addons/elements/list-video/list-video.php:153,
+#: elementor-addons/elements/list-video/list-video.php:204,
+#: elementor-addons/elements/list-video/list-video.php:253,
+#: elementor-addons/elements/tour/tour.php:67,
+#: inc/admin/customizer-sections/footer-options.php:72,
+#: inc/widgets/button/button.php:22, inc/widgets/info-sale/info-sale.php:72,
+#: inc/widgets/list-video/list-video.php:101,
+#: inc/widgets/list-video/list-video.php:135,
+#: inc/widgets/list-video/list-video.php:169,
+#: inc/widgets/main-slider/main-slider.php:39,
+#: inc/widgets/single-post/single-post.php:67, inc/widgets/tour/tour.php:32
+msgid "Link"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:81
+msgid "Custom Style Settings"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:88,
+#: inc/widgets/button/button.php:41, inc/widgets/button/button.php:46
+msgid "Custom Style"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:91,
+#: elementor-addons/elements/counters-box/counters-box.php:98,
+#: elementor-addons/elements/heading/heading.php:166,
+#: elementor-addons/elements/heading/heading.php:212,
+#: elementor-addons/elements/hotel-room/hotel-room.php:158,
+#: elementor-addons/elements/icon-box/icon-box.php:143,
+#: elementor-addons/elements/single-images/single-images.php:97,
+#: elementor-addons/elements/single-post/single-post.php:83,
+#: elementor-addons/elements/single-post/single-post.php:100,
+#: elementor-addons/elements/single-post/single-post.php:165,
+#: inc/admin/customizer-sections/general-featured.php:37,
+#: inc/widgets/button/button.php:49,
+#: inc/widgets/counters-box/counters-box.php:47,
+#: inc/widgets/heading/heading.php:172, inc/widgets/heading/heading.php:218,
+#: inc/widgets/hotel-room/hotel-room.php:101,
+#: inc/widgets/icon-box/icon-box.php:482,
+#: inc/widgets/icon-box/icon-box.php:514,
+#: inc/widgets/list-post/list-post.php:105,
+#: inc/widgets/single-images/single-images.php:55,
+#: inc/widgets/single-post/single-post.php:39,
+#: inc/widgets/single-post/single-post.php:53,
+#: inc/widgets/single-post/single-post.php:120
+msgid "No"
+msgstr "Нет"
+
+#: elementor-addons/elements/button/button.php:92,
+#: elementor-addons/elements/heading/heading.php:165,
+#: elementor-addons/elements/hotel-room/hotel-room.php:157,
+#: elementor-addons/elements/single-post/single-post.php:82,
+#: elementor-addons/elements/single-post/single-post.php:99,
+#: elementor-addons/elements/single-post/single-post.php:164,
+#: inc/widgets/button/button.php:50, inc/widgets/heading/heading.php:171,
+#: inc/widgets/hotel-room/hotel-room.php:100,
+#: inc/widgets/icon-box/icon-box.php:483,
+#: inc/widgets/list-post/list-post.php:106,
+#: inc/widgets/single-post/single-post.php:38,
+#: inc/widgets/single-post/single-post.php:52,
+#: inc/widgets/single-post/single-post.php:119
+msgid "Yes"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:101
+msgid "Button color"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:113,
+#: inc/admin/customizer-sections/header-mainmenu.php:52,
+#: inc/admin/customizer-sections/header-mobile.php:76
+msgid "Text color"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:125,
+#: inc/widgets/button/button.php:65
+msgid "Button Hover Color"
+msgstr ""
+
+#: elementor-addons/elements/button/button.php:137,
+#: inc/widgets/button/button.php:70
+msgid "Text Hover Color"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:17
+msgid "Thim: Column Post"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:61
+msgid "Column Post Settings"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:68,
+#: elementor-addons/elements/gallery/gallery.php:39,
+#: elementor-addons/elements/gallery/gallery.php:72,
+#: elementor-addons/elements/list-post/list-post.php:173,
+#: inc/widgets/gallery/gallery.php:17
+msgid "Select Category"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:79,
+#: elementor-addons/elements/list-post/list-post.php:207,
+#: elementor-addons/elements/testimonials/testimonials.php:99,
+#: inc/widgets/column-post/column-post.php:29,
+#: inc/widgets/list-post/list-post.php:111
+msgid "Number Post"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:88,
+#: elementor-addons/elements/gallery-images/gallery-images.php:52
+msgid "Column Post"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:91,
+#: inc/widgets/column-post/column-post.php:36
+msgid "2"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:92,
+#: inc/widgets/column-post/column-post.php:37
+msgid "3"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:93,
+#: inc/widgets/column-post/column-post.php:38
+msgid "4"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:102,
+#: elementor-addons/elements/list-post/list-post.php:216
+msgid "Oder By"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:105,
+#: elementor-addons/elements/list-post/list-post.php:219,
+#: inc/widgets/column-post/column-post.php:45,
+#: inc/widgets/list-post/list-post.php:118
+msgid "Popular"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:106,
+#: elementor-addons/elements/list-post/list-post.php:220,
+#: inc/widgets/column-post/column-post.php:46,
+#: inc/widgets/list-post/list-post.php:119
+msgid "Recent"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:108,
+#: elementor-addons/elements/list-post/list-post.php:222,
+#: inc/widgets/column-post/column-post.php:48,
+#: inc/widgets/list-post/list-post.php:121
+msgid "Random"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:117,
+#: elementor-addons/elements/list-post/list-post.php:231
+msgid "Sort By"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:120,
+#: elementor-addons/elements/list-post/list-post.php:234,
+#: inc/widgets/column-post/column-post.php:55,
+#: inc/widgets/list-post/list-post.php:128
+msgid "ASC"
+msgstr ""
+
+#: elementor-addons/elements/column-post/column-post.php:121,
+#: elementor-addons/elements/list-post/list-post.php:235,
+#: inc/widgets/column-post/column-post.php:56,
+#: inc/widgets/list-post/list-post.php:129
+msgid "DESC"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:17,
+#: inc/widgets/copyright/copyright.php:15
+msgid "Thim: Copyright"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:36
+msgid "Copyright Settings"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:43,
+#: inc/widgets/copyright/copyright.php:25
+msgid "First Text"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:45,
+#: elementor-addons/elements/copyright/copyright.php:56,
+#: elementor-addons/elements/copyright/copyright.php:67,
+#: elementor-addons/elements/copyright/copyright.php:93,
+#: elementor-addons/elements/counters-box/counters-box.php:48,
+#: elementor-addons/elements/feature/feature.php:47,
+#: elementor-addons/elements/feature/feature.php:57,
+#: elementor-addons/elements/gallery-images/gallery-images.php:159,
+#: elementor-addons/elements/google-map/google-map.php:47,
+#: elementor-addons/elements/google-map/google-map.php:69,
+#: elementor-addons/elements/google-map/google-map.php:98,
+#: elementor-addons/elements/info-sale/info-sale.php:58,
+#: elementor-addons/elements/info-sale/info-sale.php:73,
+#: elementor-addons/elements/list-html/list-html.php:47,
+#: elementor-addons/elements/list-html/list-html.php:57,
+#: elementor-addons/elements/social/social.php:45,
+#: elementor-addons/elements/tour/tour.php:58
+msgid "Add your text here"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:54,
+#: inc/widgets/copyright/copyright.php:30
+msgid "Year"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:65,
+#: inc/widgets/copyright/copyright.php:35
+msgid "Site Name"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:76,
+#: inc/widgets/copyright/copyright.php:40
+msgid "Link Site"
+msgstr ""
+
+#: elementor-addons/elements/copyright/copyright.php:91,
+#: inc/widgets/copyright/copyright.php:45
+msgid "Last Text"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:17,
+#: inc/widgets/counters-box/counters-box.php:9
+msgid "Thim: Counters Box"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:39
+msgid "Counters Box Settings"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:46
+msgid "Counters Label"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:57,
+#: inc/widgets/counters-box/counters-box.php:25
+msgid "Counters Value"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:68,
+#: elementor-addons/elements/icon-box/icon-box.php:396,
+#: elementor-addons/elements/icon-box/icon-box.php:422,
+#: inc/widgets/icon-box/icon-box.php:265, inc/widgets/icon-box/icon-box.php:294
+msgid "Select Icon:"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:70,
+#: elementor-addons/elements/icon-box/icon-box.php:398,
+#: elementor-addons/elements/icon-box/icon-box.php:424
+msgid "Choose..."
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:77
+msgid "Border Icon Color"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:86
+msgid "Counters Color"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:95,
+#: elementor-addons/elements/heading/heading.php:209,
+#: elementor-addons/elements/icon-box/icon-box.php:140,
+#: elementor-addons/elements/single-images/single-images.php:94,
+#: inc/widgets/counters-box/counters-box.php:45,
+#: inc/widgets/heading/heading.php:216, inc/widgets/icon-box/icon-box.php:512,
+#: inc/widgets/single-images/single-images.php:53
+msgid "CSS Animation"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:99,
+#: elementor-addons/elements/heading/heading.php:213,
+#: elementor-addons/elements/icon-box/icon-box.php:144,
+#: elementor-addons/elements/single-images/single-images.php:98,
+#: inc/widgets/counters-box/counters-box.php:48,
+#: inc/widgets/heading/heading.php:219, inc/widgets/icon-box/icon-box.php:515,
+#: inc/widgets/single-images/single-images.php:56
+msgid "Top to bottom"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:100,
+#: elementor-addons/elements/heading/heading.php:214,
+#: elementor-addons/elements/icon-box/icon-box.php:145,
+#: elementor-addons/elements/single-images/single-images.php:99,
+#: inc/widgets/counters-box/counters-box.php:49,
+#: inc/widgets/heading/heading.php:220, inc/widgets/icon-box/icon-box.php:516,
+#: inc/widgets/single-images/single-images.php:57
+msgid "Bottom to top"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:101,
+#: elementor-addons/elements/heading/heading.php:215,
+#: elementor-addons/elements/icon-box/icon-box.php:146,
+#: elementor-addons/elements/single-images/single-images.php:100,
+#: inc/widgets/counters-box/counters-box.php:50,
+#: inc/widgets/heading/heading.php:221, inc/widgets/icon-box/icon-box.php:517,
+#: inc/widgets/single-images/single-images.php:58
+msgid "Left to right"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:102,
+#: elementor-addons/elements/heading/heading.php:216,
+#: elementor-addons/elements/icon-box/icon-box.php:147,
+#: elementor-addons/elements/single-images/single-images.php:101,
+#: inc/widgets/counters-box/counters-box.php:51,
+#: inc/widgets/heading/heading.php:222, inc/widgets/icon-box/icon-box.php:518,
+#: inc/widgets/single-images/single-images.php:59
+msgid "Right to left"
+msgstr ""
+
+#: elementor-addons/elements/counters-box/counters-box.php:103,
+#: elementor-addons/elements/heading/heading.php:217,
+#: elementor-addons/elements/icon-box/icon-box.php:148,
+#: elementor-addons/elements/single-images/single-images.php:102,
+#: inc/widgets/counters-box/counters-box.php:52,
+#: inc/widgets/heading/heading.php:223, inc/widgets/icon-box/icon-box.php:519,
+#: inc/widgets/single-images/single-images.php:60
+msgid "Appear from center"
+msgstr ""
+
+#: elementor-addons/elements/feature/feature.php:17
+msgid "Thim: Featured"
+msgstr ""
+
+#: elementor-addons/elements/feature/feature.php:36
+msgid "Featured Settings"
+msgstr ""
+
+#: elementor-addons/elements/feature/feature.php:45,
+#: elementor-addons/elements/list-html/list-html.php:45
+msgid "Panel Title"
+msgstr ""
+
+#: elementor-addons/elements/feature/feature.php:55,
+#: elementor-addons/elements/list-html/list-html.php:55
+msgid "Panel Body"
+msgstr ""
+
+#: elementor-addons/elements/feature/feature.php:65,
+#: elementor-addons/elements/info-sale/info-sale.php:131,
+#: elementor-addons/elements/list-html/list-html.php:65,
+#: elementor-addons/elements/list-video/list-video.php:164,
+#: elementor-addons/elements/list-video/list-video.php:214,
+#: elementor-addons/elements/list-video/list-video.php:263,
+#: elementor-addons/elements/social/social.php:249,
+#: elementor-addons/elements/tour/tour.php:100
+msgid "Panel List"
+msgstr ""
+
+#: elementor-addons/elements/gallery/gallery.php:17
+msgid "Thim: Filter Gallery"
+msgstr ""
+
+#: elementor-addons/elements/gallery/gallery.php:65
+msgid "Gallery Settings"
+msgstr ""
+
+#: elementor-addons/elements/gallery/gallery.php:83,
+#: inc/widgets/gallery/gallery.php:23
+msgid "Limit Post"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:17
+msgid "Thim: Gallery Image"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:45
+msgid "Gallery Image Settings"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:55,
+#: inc/widgets/gallery-images/gallery-images.php:22
+msgid "Gallery Slider"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:56,
+#: inc/widgets/gallery-images/gallery-images.php:23
+msgid "Gallery Column"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:107
+msgid "Add Images"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:127,
+#: inc/widgets/gallery-images/gallery-images.php:46
+msgid ""
+"Enter URL if you want this image to have a link. These links are separated "
+"by comma (Ex: #,#,#,#)"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:129
+msgid "Add your links here"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:136,
+#: elementor-addons/elements/social/social.php:183, inc/widgets/box/box.php:92,
+#: inc/widgets/button/button.php:27,
+#: inc/widgets/gallery-images/gallery-images.php:50,
+#: inc/widgets/hotel-room/hotel-room.php:137,
+#: inc/widgets/single-images/single-images.php:35,
+#: inc/widgets/social/social.php:161
+msgid "Link Target"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:140,
+#: elementor-addons/elements/social/social.php:186, inc/widgets/box/box.php:94,
+#: inc/widgets/gallery-images/gallery-images.php:52,
+#: inc/widgets/heading/heading.php:206,
+#: inc/widgets/hotel-room/hotel-room.php:140,
+#: inc/widgets/single-images/single-images.php:37,
+#: inc/widgets/social/social.php:163
+msgid "Same window"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:144,
+#: elementor-addons/elements/social/social.php:187, inc/widgets/box/box.php:95,
+#: inc/widgets/gallery-images/gallery-images.php:53,
+#: inc/widgets/heading/heading.php:207,
+#: inc/widgets/hotel-room/hotel-room.php:141,
+#: inc/widgets/single-images/single-images.php:38,
+#: inc/widgets/social/social.php:164
+msgid "New window"
+msgstr ""
+
+#: elementor-addons/elements/gallery-images/gallery-images.php:157
+msgid "Show Text Gallery"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:17,
+#: inc/widgets/google-map/google-map.php:7
+msgid "Thim: Google Maps"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:38
+msgid "Google Maps"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:54,
+#: inc/widgets/google-map/google-map.php:21
+msgid "Google map Options"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:57,
+#: inc/widgets/google-map/google-map.php:23
+msgid "Use API"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:58,
+#: inc/widgets/google-map/google-map.php:24
+msgid "Use Map Iframe"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:66
+msgid "Google Map API Key"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:67
+msgid ""
+"Enter your Google Map API Key. Refer on https://developers.google."
+"com/maps/documentation/javascript/get-api-key#get-an-api-key"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:80,
+#: inc/admin/customizer-sections/blog-frontpage.php:29,
+#: inc/admin/customizer-sections/blog-setting.php:29,
+#: inc/admin/customizer-sections/general-styling-layout.php:5
+msgid "Layout"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:84,
+#: inc/widgets/google-map/google-map.php:37,
+#: inc/widgets/google-map/google-map.php:51
+msgid "Coordinates"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:96
+msgid "Location"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:109,
+#: inc/widgets/google-map/google-map.php:62
+msgid "Lat"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:122,
+#: inc/widgets/google-map/google-map.php:67
+msgid "Lng"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:135
+msgid "Height (px)"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:146
+msgid "Zoom Level"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:166
+msgid "Scroll To Zoom"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:178,
+#: inc/widgets/google-map/google-map.php:122
+msgid "Draggable"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:192,
+#: inc/widgets/google-map/google-map.php:133
+msgid "Markers"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:202,
+#: inc/widgets/google-map/google-map.php:144
+msgid "Show marker at map center"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:211,
+#: inc/widgets/google-map/google-map.php:149
+msgid "Marker Icon"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:212,
+#: inc/widgets/google-map/google-map.php:150
+msgid "Replaces the default map marker with your own image."
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:222,
+#: inc/widgets/google-map/google-map.php:160
+msgid "Place"
+msgstr ""
+
+#: elementor-addons/elements/google-map/google-map.php:231
+msgid "Marker Positions"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:17,
+#: inc/widgets/heading/heading.php:7
+msgid "Thim: Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:40
+msgid "Heading Settings"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:50,
+#: elementor-addons/elements/info-sale/info-sale.php:46,
+#: elementor-addons/elements/search-room/search-room.php:47,
+#: elementor-addons/elements/testimonials/testimonials.php:46,
+#: elementor-addons/elements/video/video.php:47,
+#: inc/widgets/heading/heading.php:21,
+#: inc/widgets/search-room/search-room.php:21,
+#: inc/widgets/testimonials/testimonials.php:21, inc/widgets/video/video.php:23
+msgid "Style Old"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:51,
+#: elementor-addons/elements/search-room/search-room.php:48,
+#: elementor-addons/elements/testimonials/testimonials.php:47,
+#: elementor-addons/elements/video/video.php:46,
+#: inc/widgets/heading/heading.php:22,
+#: inc/widgets/search-room/search-room.php:22,
+#: inc/widgets/testimonials/testimonials.php:22, inc/widgets/video/video.php:22
+msgid "Style New"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:60,
+#: elementor-addons/elements/heading/heading.php:62,
+#: inc/widgets/heading/heading.php:32
+msgid "Small Heading Text"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:73,
+#: elementor-addons/elements/heading/heading.php:75
+msgid "Heading Title"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:83,
+#: inc/widgets/heading/heading.php:140
+msgid "Sub Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:85,
+#: inc/admin/customizer-sections/blog-frontpage.php:188,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:114,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:115,
+#: inc/admin/customizer-sections/hotelbooking-single.php:114,
+#: inc/admin/customizer-sections/hotelbooking-single.php:115
+msgid "Sub Title"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:96,
+#: inc/widgets/heading/heading.php:149
+msgid "Background Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:98,
+#: elementor-addons/elements/list-post/list-post.php:159,
+#: elementor-addons/elements/list-post/list-post.php:161,
+#: elementor-addons/elements/list-video/list-video.php:67,
+#: elementor-addons/elements/testimonials/testimonials.php:86,
+#: elementor-addons/elements/video/video.php:67,
+#: elementor-addons/elements/video/video.php:69,
+#: inc/widgets/list-post/list-post.php:70,
+#: inc/widgets/list-video/list-video.php:39, inc/widgets/video/video.php:39
+msgid "Background Title"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:109
+msgid "Description Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:111
+msgid "Description Title"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:122,
+#: elementor-addons/elements/icon-box/icon-box.php:91,
+#: inc/widgets/heading/heading.php:46, inc/widgets/icon-box/icon-box.php:104
+msgid "Show Separator"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:134
+msgid "Text Heading Color"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:146,
+#: elementor-addons/elements/icon-box/icon-box.php:62,
+#: elementor-addons/elements/icon-box/icon-box.php:550,
+#: inc/widgets/heading/heading.php:63, inc/widgets/icon-box/icon-box.php:33
+msgid "Size Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:149,
+#: elementor-addons/elements/icon-box/icon-box.php:65
+msgid "H2"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:150,
+#: elementor-addons/elements/icon-box/icon-box.php:66
+msgid "H3"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:151,
+#: elementor-addons/elements/icon-box/icon-box.php:67
+msgid "H4"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:152,
+#: elementor-addons/elements/icon-box/icon-box.php:68
+msgid "H5"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:153,
+#: elementor-addons/elements/icon-box/icon-box.php:69
+msgid "H6"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:162
+msgid "Show Button"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:178,
+#: inc/widgets/heading/heading.php:186
+msgid "Title Button Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:180
+msgid "Title Button"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:191
+msgid "Link Button"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:226,
+#: elementor-addons/elements/icon-box/icon-box.php:78
+msgid "Style Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:230,
+#: elementor-addons/elements/icon-box/icon-box.php:82,
+#: inc/admin/customizer-sections/header-stickymenu.php:54,
+#: inc/widgets/heading/heading.php:79, inc/widgets/icon-box/icon-box.php:49
+msgid "Custom"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:241,
+#: inc/widgets/heading/heading.php:89
+msgid "Custom Font Heading"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:251,
+#: elementor-addons/elements/icon-box/icon-box.php:169,
+#: inc/widgets/heading/heading.php:98, inc/widgets/icon-box/icon-box.php:68
+msgid "Font Size"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:260,
+#: elementor-addons/elements/icon-box/icon-box.php:178,
+#: elementor-addons/elements/icon-box/icon-box.php:237,
+#: inc/widgets/heading/heading.php:106, inc/widgets/icon-box/icon-box.php:76,
+#: inc/widgets/icon-box/icon-box.php:130
+msgid "Custom Font Weight"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:264,
+#: elementor-addons/elements/icon-box/icon-box.php:182,
+#: elementor-addons/elements/icon-box/icon-box.php:241,
+#: inc/widgets/heading/heading.php:109, inc/widgets/icon-box/icon-box.php:80,
+#: inc/widgets/icon-box/icon-box.php:134
+msgid "Bold"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:265,
+#: elementor-addons/elements/icon-box/icon-box.php:183,
+#: elementor-addons/elements/icon-box/icon-box.php:242,
+#: inc/widgets/heading/heading.php:110, inc/widgets/icon-box/icon-box.php:81,
+#: inc/widgets/icon-box/icon-box.php:135
+msgid "100"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:266,
+#: elementor-addons/elements/icon-box/icon-box.php:184,
+#: elementor-addons/elements/icon-box/icon-box.php:243,
+#: inc/widgets/heading/heading.php:111, inc/widgets/icon-box/icon-box.php:82,
+#: inc/widgets/icon-box/icon-box.php:136
+msgid "200"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:267,
+#: elementor-addons/elements/icon-box/icon-box.php:185,
+#: elementor-addons/elements/icon-box/icon-box.php:244,
+#: inc/widgets/heading/heading.php:112, inc/widgets/icon-box/icon-box.php:83,
+#: inc/widgets/icon-box/icon-box.php:137
+msgid "300"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:268,
+#: elementor-addons/elements/icon-box/icon-box.php:186,
+#: elementor-addons/elements/icon-box/icon-box.php:245,
+#: inc/widgets/heading/heading.php:113, inc/widgets/icon-box/icon-box.php:84,
+#: inc/widgets/icon-box/icon-box.php:138
+msgid "400"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:269,
+#: elementor-addons/elements/icon-box/icon-box.php:187,
+#: elementor-addons/elements/icon-box/icon-box.php:246,
+#: inc/widgets/heading/heading.php:114, inc/widgets/icon-box/icon-box.php:85,
+#: inc/widgets/icon-box/icon-box.php:139
+msgid "500"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:270,
+#: elementor-addons/elements/icon-box/icon-box.php:188,
+#: elementor-addons/elements/icon-box/icon-box.php:247,
+#: inc/widgets/heading/heading.php:115, inc/widgets/icon-box/icon-box.php:86,
+#: inc/widgets/icon-box/icon-box.php:140
+msgid "600"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:271,
+#: elementor-addons/elements/icon-box/icon-box.php:189,
+#: elementor-addons/elements/icon-box/icon-box.php:248,
+#: inc/widgets/heading/heading.php:116, inc/widgets/icon-box/icon-box.php:87,
+#: inc/widgets/icon-box/icon-box.php:141
+msgid "700"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:272,
+#: elementor-addons/elements/icon-box/icon-box.php:190,
+#: elementor-addons/elements/icon-box/icon-box.php:249,
+#: inc/widgets/heading/heading.php:117, inc/widgets/icon-box/icon-box.php:88,
+#: inc/widgets/icon-box/icon-box.php:142
+msgid "800"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:273,
+#: elementor-addons/elements/icon-box/icon-box.php:191,
+#: elementor-addons/elements/icon-box/icon-box.php:250,
+#: inc/widgets/heading/heading.php:118, inc/widgets/icon-box/icon-box.php:89,
+#: inc/widgets/icon-box/icon-box.php:143
+msgid "900"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:282,
+#: inc/widgets/heading/heading.php:125
+msgid "Custom Font Style"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:285
+msgid "Inherit"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:286
+msgid "Initial"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:287
+msgid "Italic"
+msgstr ""
+
+#: elementor-addons/elements/heading/heading.php:289
+msgid "Oblique"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:17,
+#: inc/widgets/hotel-room/hotel-room.php:15
+msgid "Thim: Room Slider"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:69
+msgid "Room Slider Settings"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:80,
+#: elementor-addons/elements/list-video/list-video.php:49,
+#: elementor-addons/elements/testimonials/testimonials.php:49,
+#: inc/widgets/hotel-room/hotel-room.php:28,
+#: inc/widgets/list-video/list-video.php:24,
+#: inc/widgets/testimonials/testimonials.php:24
+msgid "Style 2"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:81,
+#: elementor-addons/elements/testimonials/testimonials.php:50,
+#: inc/widgets/hotel-room/hotel-room.php:29,
+#: inc/widgets/testimonials/testimonials.php:25
+msgid "Style 3"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:82,
+#: elementor-addons/elements/testimonials/testimonials.php:51,
+#: inc/widgets/hotel-room/hotel-room.php:30,
+#: inc/widgets/testimonials/testimonials.php:26
+msgid "Style 4"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:94,
+#: inc/widgets/hotel-room/hotel-room.php:41
+msgid "Room Type"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:95,
+#: inc/widgets/hotel-room/hotel-room.php:42
+msgid "Latest Rooms"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:96,
+#: inc/widgets/hotel-room/hotel-room.php:43
+msgid "Best Review"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:97,
+#: inc/widgets/hotel-room/hotel-room.php:44
+msgid "Last Review"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:98,
+#: inc/widgets/hotel-room/hotel-room.php:45
+msgid "ID Room"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:107,
+#: inc/widgets/hotel-room/hotel-room.php:55
+msgid "Select Room Type"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:120
+msgid "Room ID List"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:122,
+#: inc/widgets/hotel-room/hotel-room.php:70
+msgid "Room ID list ex: 123,231 ..."
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:133,
+#: elementor-addons/elements/tour/tour.php:111
+msgid "Number Of Items"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:145,
+#: inc/widgets/hotel-room/hotel-room.php:92
+msgid "Number of rooms to show"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:154
+msgid "Show Text All Room"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:170
+msgid "Text Link Room"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:172
+msgid "Add text in button link all room"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:184
+msgid "Link Room"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:202
+msgid "Show Pagination"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:213
+msgid "Show Navigation"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:225,
+#: inc/widgets/hotel-room/hotel-room.php:173
+msgid "Nagination Position"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:228,
+#: elementor-addons/elements/icon-box/icon-box.php:568,
+#: inc/widgets/hotel-room/hotel-room.php:176
+msgid "Top"
+msgstr ""
+
+#: elementor-addons/elements/hotel-room/hotel-room.php:229,
+#: inc/widgets/hotel-room/hotel-room.php:177
+msgid "Bottom"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:17,
+#: inc/widgets/icon-box/icon-box.php:7
+msgid "Thim: Icon Box"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:36
+msgid "Icon Box Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:100,
+#: inc/widgets/icon-box/icon-box.php:424
+msgid "Widget Background"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:103,
+#: elementor-addons/elements/icon-box/icon-box.php:553,
+#: inc/widgets/icon-box/icon-box.php:392
+msgid "None"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:104
+msgid "Video Background"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:113
+msgid "Video"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:114
+msgid ""
+"Select an uploaded video in mp4 format. Other formats, such as webm and ogv "
+"will work in some browsers. You can use an online service such as 'http:"
+"//video.online-convert.com/convert-to-mp4' to convert your videos to mp4."
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:126
+msgid "Cover Image"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:159
+msgid "Custom Heading Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:200
+msgid "Margin Bottom"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:211
+msgid "Description Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:218,
+#: elementor-addons/elements/icon-box/icon-box.php:220,
+#: inc/widgets/icon-box/icon-box.php:115
+msgid "Add description"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:228,
+#: inc/widgets/icon-box/icon-box.php:122
+msgid "Custom Font Size"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:259,
+#: inc/widgets/icon-box/icon-box.php:149
+msgid "Color Description"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:270
+msgid "Read More Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:292,
+#: elementor-addons/elements/icon-box/icon-box.php:382
+msgid "Apply Link To"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:295
+msgid "Complete Box"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:296
+msgid "Box Title"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:297
+msgid "Display Read More"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:308
+msgid "Button Read More Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:318,
+#: elementor-addons/elements/icon-box/icon-box.php:320,
+#: inc/widgets/icon-box/icon-box.php:193
+msgid "Read More Text"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:346,
+#: elementor-addons/elements/icon-box/icon-box.php:505,
+#: elementor-addons/elements/search-room/search-room.php:70
+msgid "Background Color"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:355
+msgid "Color Hover"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:364
+msgid "Background Color Hover"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:375
+msgid "Icon Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:385,
+#: inc/widgets/icon-box/icon-box.php:283
+msgid "Font Awesome Icon"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:386
+msgid "Font 7 stroke Icon"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:387,
+#: inc/widgets/icon-box/icon-box.php:312
+msgid "Custom Image Icon"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:408,
+#: elementor-addons/elements/icon-box/icon-box.php:436
+msgid "Icon Font Size (px)"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:450
+msgid "Choose Image"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:464,
+#: inc/widgets/icon-box/icon-box.php:334
+msgid "Width Box Icon"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:477
+msgid "Color Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:487
+msgid "Icon Color"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:514
+msgid "Hover Color"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:523
+msgid "Boder Hover Color"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:532
+msgid "Background Hover Color"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:543
+msgid "Layout Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:554,
+#: inc/admin/customizer-sections/footer-copyright.php:50,
+#: inc/widgets/icon-box/icon-box.php:393
+msgid "Circle"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:563
+msgid "Icon Position"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:566,
+#: elementor-addons/elements/icon-box/icon-box.php:580,
+#: elementor-addons/elements/list-post/list-post.php:146,
+#: elementor-addons/elements/single-post/single-post.php:68,
+#: elementor-addons/elements/single-post/single-post.php:150,
+#: inc/widgets/list-post/list-post.php:54,
+#: inc/widgets/single-post/single-post.php:92,
+#: inc/widgets/single-post/single-post.php:108
+msgid "Left"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:567,
+#: elementor-addons/elements/icon-box/icon-box.php:581,
+#: elementor-addons/elements/list-post/list-post.php:147,
+#: elementor-addons/elements/single-post/single-post.php:69,
+#: elementor-addons/elements/single-post/single-post.php:151,
+#: inc/widgets/list-post/list-post.php:55,
+#: inc/widgets/single-post/single-post.php:93,
+#: inc/widgets/single-post/single-post.php:109
+msgid "Right"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:577
+msgid "Text Align"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:582,
+#: elementor-addons/elements/list-post/list-post.php:148,
+#: elementor-addons/elements/single-post/single-post.php:70,
+#: inc/widgets/list-post/list-post.php:56,
+#: inc/widgets/single-post/single-post.php:94
+msgid "Center"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:593,
+#: elementor-addons/elements/video/video.php:36
+msgid "Video Settings"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:603,
+#: inc/widgets/icon-box/icon-box.php:470,
+#: inc/widgets/main-slider/main-slider.php:44
+msgid "Auto Play"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:612
+msgid "Auto Hiden"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:621,
+#: inc/widgets/icon-box/icon-box.php:490
+msgid "Muted"
+msgstr ""
+
+#: elementor-addons/elements/icon-box/icon-box.php:630,
+#: inc/widgets/icon-box/icon-box.php:500
+msgid "Loop"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:17,
+#: inc/widgets/info-sale/info-sale.php:9
+msgid "Thim: Info Sale"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:36
+msgid "Info Sale Settings"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:43
+msgid "Select Style"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:47,
+#: elementor-addons/elements/list-video/list-video.php:48,
+#: elementor-addons/elements/single-post/single-post.php:47,
+#: elementor-addons/elements/testimonials/testimonials.php:48,
+#: elementor-addons/elements/video/video.php:48,
+#: inc/widgets/info-sale/info-sale.php:23,
+#: inc/widgets/list-video/list-video.php:23,
+#: inc/widgets/single-post/single-post.php:21,
+#: inc/widgets/testimonials/testimonials.php:23, inc/widgets/video/video.php:24
+msgid "Style 1"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:71,
+#: elementor-addons/elements/single-images/single-images.php:43,
+#: elementor-addons/elements/tour/tour.php:45,
+#: inc/admin/customizer-sections/general-featured.php:36,
+#: inc/widgets/gallery-images/gallery-images.php:34,
+#: inc/widgets/info-sale/info-sale.php:47,
+#: inc/widgets/list-video/list-video.php:34,
+#: inc/widgets/single-images/single-images.php:19, inc/widgets/tour/tour.php:22
+msgid "Image"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:81,
+#: inc/widgets/info-sale/info-sale.php:52
+msgid "Primary Title"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:83,
+#: inc/widgets/info-sale/info-sale.php:53
+msgid "Savings"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:91,
+#: inc/widgets/info-sale/info-sale.php:57
+msgid "Second Title"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:93,
+#: elementor-addons/elements/info-sale/info-sale.php:103,
+#: inc/widgets/info-sale/info-sale.php:58,
+#: inc/widgets/info-sale/info-sale.php:63
+msgid "Red Hot Summer"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:101,
+#: inc/widgets/info-sale/info-sale.php:62
+msgid "Short Content"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:111,
+#: elementor-addons/elements/list-post/list-post.php:244,
+#: elementor-addons/elements/list-post/list-post.php:246,
+#: elementor-addons/elements/list-video/list-video.php:93,
+#: elementor-addons/elements/list-video/list-video.php:142,
+#: elementor-addons/elements/main-slider/main-slider.php:73,
+#: elementor-addons/elements/main-slider/main-slider.php:75,
+#: elementor-addons/elements/single-post/single-post.php:113,
+#: elementor-addons/elements/single-post/single-post.php:115,
+#: elementor-addons/elements/single-post/single-post.php:175,
+#: inc/widgets/info-sale/info-sale.php:67,
+#: inc/widgets/list-post/list-post.php:145,
+#: inc/widgets/list-video/list-video.php:60,
+#: inc/widgets/list-video/list-video.php:96,
+#: inc/widgets/main-slider/main-slider.php:34,
+#: inc/widgets/single-post/single-post.php:78,
+#: inc/widgets/single-post/single-post.php:135
+msgid "Text Link"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:113,
+#: elementor-addons/elements/list-video/list-video.php:144,
+#: inc/widgets/info-sale/info-sale.php:68
+msgid "Learn more"
+msgstr ""
+
+#: elementor-addons/elements/info-sale/info-sale.php:123,
+#: elementor-addons/elements/list-video/list-video.php:107,
+#: elementor-addons/elements/list-video/list-video.php:155,
+#: elementor-addons/elements/list-video/list-video.php:206,
+#: elementor-addons/elements/list-video/list-video.php:255,
+#: elementor-addons/elements/main-slider/main-slider.php:85,
+#: elementor-addons/elements/single-post/single-post.php:127,
+#: inc/widgets/button/button.php:23, inc/widgets/info-sale/info-sale.php:73,
+#: inc/widgets/list-video/list-video.php:71,
+#: inc/widgets/list-video/list-video.php:102,
+#: inc/widgets/list-video/list-video.php:136,
+#: inc/widgets/list-video/list-video.php:170,
+#: inc/widgets/single-post/single-post.php:68
+msgid "#"
+msgstr ""
+
+#: elementor-addons/elements/list-html/list-html.php:17
+msgid "Thim: List Html"
+msgstr ""
+
+#: elementor-addons/elements/list-html/list-html.php:36
+msgid "List Html Settings"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:17
+msgid "Thim: List Post"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:93,
+#: inc/widgets/list-post/list-post.php:7
+msgid "No Image"
+msgstr "Нет изображения"
+
+#: elementor-addons/elements/list-post/list-post.php:111
+msgid "List Post Settings"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:118,
+#: elementor-addons/elements/single-post/single-post.php:43,
+#: inc/widgets/list-post/list-post.php:30,
+#: inc/widgets/single-post/single-post.php:18
+msgid "Style"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:121,
+#: inc/widgets/list-post/list-post.php:32
+msgid "No Style"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:124,
+#: inc/widgets/list-post/list-post.php:35
+msgid "Slider 1"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:125,
+#: inc/widgets/list-post/list-post.php:36
+msgid "Slider 2"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:143
+msgid "Position Title"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:184
+msgid "Select Size Image"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:198,
+#: inc/widgets/list-post/list-post.php:102
+msgid "Show Description"
+msgstr ""
+
+#: elementor-addons/elements/list-post/list-post.php:256,
+#: elementor-addons/elements/single-post/single-post.php:125,
+#: inc/widgets/list-post/list-post.php:134
+msgid "Link All Post"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:17,
+#: inc/widgets/list-video/list-video.php:9
+msgid "Thim: List Video"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:36
+msgid "List Video Settings"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:43,
+#: elementor-addons/elements/video/video.php:43,
+#: inc/widgets/list-video/list-video.php:19,
+#: inc/widgets/list-video/list-video.php:124,
+#: inc/widgets/list-video/list-video.php:158, inc/widgets/video/video.php:19
+msgid "Layout Video"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:47,
+#: inc/widgets/list-video/list-video.php:22
+msgid "Style Default"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:51,
+#: inc/widgets/list-video/list-video.php:26, inc/widgets/video/video.php:26
+msgid "Select layout video."
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:58
+msgid "Background Video"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:60,
+#: elementor-addons/elements/list-video/list-video.php:183,
+#: elementor-addons/elements/list-video/list-video.php:232,
+#: inc/widgets/box/box.php:33, inc/widgets/box/box.php:42,
+#: inc/widgets/box/box.php:51, inc/widgets/box/box.php:78,
+#: inc/widgets/button/button.php:37,
+#: inc/widgets/gallery-images/gallery-images.php:35,
+#: inc/widgets/hotel-room/hotel-room.php:189,
+#: inc/widgets/info-sale/info-sale.php:34,
+#: inc/widgets/info-sale/info-sale.php:48,
+#: inc/widgets/list-video/list-video.php:35,
+#: inc/widgets/list-video/list-video.php:119,
+#: inc/widgets/list-video/list-video.php:153,
+#: inc/widgets/single-images/single-images.php:20, inc/widgets/tour/tour.php:23
+msgid "Select image from media library."
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:69,
+#: inc/widgets/list-video/list-video.php:40
+msgid "Amazing Video"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:80
+msgid "Video Title"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:82,
+#: inc/widgets/list-video/list-video.php:50
+msgid "Video rooms"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:95,
+#: inc/widgets/list-video/list-video.php:61
+msgid "All video room"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:122,
+#: inc/widgets/list-video/list-video.php:87
+msgid "Video Tour"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:131,
+#: inc/widgets/feature/feature.php:29, inc/widgets/list-html/list-html.php:29,
+#: inc/widgets/list-video/list-video.php:91
+msgid "Content"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:133,
+#: inc/widgets/list-video/list-video.php:92
+msgid "Duis aute irure dolor "
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:181,
+#: elementor-addons/elements/list-video/list-video.php:230,
+#: inc/widgets/list-video/list-video.php:118,
+#: inc/widgets/list-video/list-video.php:152
+msgid "Image Video"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:190,
+#: elementor-addons/elements/list-video/list-video.php:239,
+#: elementor-addons/elements/single-images/single-images.php:54
+msgid "Image Size"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:194,
+#: inc/widgets/list-video/list-video.php:127
+msgid "500 x  255"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:195,
+#: inc/widgets/list-video/list-video.php:128
+msgid "650 x 340"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:196,
+#: inc/widgets/list-video/list-video.php:129
+msgid "600 x 310"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:243,
+#: inc/widgets/list-video/list-video.php:161
+msgid "400 x  230"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:244,
+#: inc/widgets/list-video/list-video.php:162
+msgid "490 x 280"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:245,
+#: inc/widgets/list-video/list-video.php:163
+msgid "680 x 380"
+msgstr ""
+
+#: elementor-addons/elements/list-video/list-video.php:268
+msgid "Add and display up to 3 elements only"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:17
+msgid "Thim: Main Slider"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:36
+msgid "Main Slider Settings"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:43,
+#: elementor-addons/elements/video/video.php:120
+msgid "Select Background Image"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:76,
+#: inc/widgets/main-slider/main-slider.php:35
+msgid "Explorer"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:82,
+#: elementor-addons/elements/main-slider/main-slider.php:84,
+#: inc/widgets/list-video/list-video.php:70
+msgid " Link"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:92
+msgid " Auto Play"
+msgstr ""
+
+#: elementor-addons/elements/main-slider/main-slider.php:101,
+#: inc/widgets/main-slider/main-slider.php:49
+msgid " Auto Speed"
+msgstr ""
+
+#: elementor-addons/elements/mini-cart-room/mini-cart-room.php:17,
+#: inc/widgets/mini-cart-room/mini-cart-room.php:7
+msgid "Thim: Mini Cart Room"
+msgstr ""
+
+#: elementor-addons/elements/mini-cart-room/mini-cart-room.php:36
+msgid "Mini Cart Room Settings"
+msgstr ""
+
+#: elementor-addons/elements/search-room/search-room.php:18,
+#: inc/widgets/search-room/search-room.php:7
+msgid "Thim: Search Room"
+msgstr ""
+
+#: elementor-addons/elements/search-room/search-room.php:37
+msgid "Search Room Settings"
+msgstr ""
+
+#: elementor-addons/elements/search-room/search-room.php:96
+msgid "Show Child"
+msgstr ""
+
+#: elementor-addons/elements/search-room/search-room.php:108
+msgid "Use MultiDate "
+msgstr ""
+
+#: elementor-addons/elements/shortcode/shortcode.php:17
+msgid "Thim: Shortcode Title"
+msgstr ""
+
+#: elementor-addons/elements/shortcode/shortcode.php:36
+msgid "Shortcode Settings"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:17
+msgid "Thim: Single Image"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:36
+msgid "Single Image Settings"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:56,
+#: inc/widgets/box/box.php:82,
+#: inc/widgets/gallery-images/gallery-images.php:40,
+#: inc/widgets/single-images/single-images.php:25
+msgid "Image size"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:57
+msgid ""
+"Enter image size. Example: \"thumbnail\", \"medium\", \"large\", \"full\" or "
+"enter image size in pixels: 200x100 (Width x Height)."
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:80
+msgid "Image Alignment"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:83,
+#: inc/widgets/single-images/single-images.php:46
+msgid "Align Left"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:84,
+#: inc/widgets/single-images/single-images.php:47
+msgid "Align Right"
+msgstr ""
+
+#: elementor-addons/elements/single-images/single-images.php:85,
+#: inc/widgets/single-images/single-images.php:48
+msgid "Align Center"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:17,
+#: inc/widgets/single-post/single-post.php:7
+msgid "Thim: Single Post"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:36
+msgid "Single Post Settings"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:65
+msgid "Title Position"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:79,
+#: inc/widgets/single-post/single-post.php:35
+msgid "Show  Background Color"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:96
+msgid "Show Text Link"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:137
+msgid "Post  ID"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:139
+msgid "Enter only 1 post ID"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:147
+msgid "Content Position"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:161,
+#: inc/widgets/single-post/single-post.php:116
+msgid "Show  Post Link"
+msgstr ""
+
+#: elementor-addons/elements/single-post/single-post.php:177,
+#: inc/widgets/single-post/single-post.php:79,
+#: inc/widgets/single-post/single-post.php:136
+msgid "Discover now"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:17
+msgid "Thim: Social"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:36
+msgid "Social Settings"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:53,
+#: inc/widgets/social/social.php:25
+msgid "Version"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:56
+msgid "Old"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:57,
+#: inc/widgets/social/social.php:28
+msgid "New"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:66,
+#: elementor-addons/elements/social/social.php:68
+msgid "Enter Link Facebook"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:79,
+#: elementor-addons/elements/social/social.php:81
+msgid "Enter Link Twitter"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:92,
+#: elementor-addons/elements/social/social.php:94
+msgid "Enter Link Google"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:105,
+#: elementor-addons/elements/social/social.php:107
+msgid "Enter Link Dribble"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:118,
+#: elementor-addons/elements/social/social.php:120
+msgid "Enter Link Linkedin"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:131,
+#: elementor-addons/elements/social/social.php:133
+msgid "Enter Link Pinterest"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:144,
+#: elementor-addons/elements/social/social.php:146
+msgid "Enter Link Digg"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:157,
+#: elementor-addons/elements/social/social.php:159
+msgid "Enter Link Youtube"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:170,
+#: elementor-addons/elements/social/social.php:172
+msgid "Enter Link Instagram"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:196
+msgid "Rel Attribute"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:200
+msgid "Nofollow"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:211,
+#: inc/widgets/social/social.php:130
+msgid "Social Name"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:214,
+#: inc/widgets/social/social.php:132
+msgid "Foursquare"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:215,
+#: inc/widgets/social/social.php:133
+msgid "Tripadvisor"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:216,
+#: inc/widgets/social/social.php:134
+msgid "Yelp"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:219,
+#: inc/widgets/social/social.php:137
+msgid "Instagram"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:222,
+#: inc/widgets/social/social.php:140
+msgid "Youtube"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:223,
+#: inc/widgets/social/social.php:141
+msgid "Flickr"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:224,
+#: inc/widgets/social/social.php:142
+msgid "Digg"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:225,
+#: inc/widgets/social/social.php:143
+msgid "Skype"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:226,
+#: inc/widgets/social/social.php:144
+msgid "Vimeo"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:227,
+#: inc/widgets/social/social.php:145
+msgid "Tumblr"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:228,
+#: inc/widgets/social/social.php:146
+msgid "Linkedin"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:229,
+#: inc/widgets/social/social.php:147
+msgid "Dribble"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:230,
+#: inc/widgets/social/social.php:148
+msgid "Map Marker"
+msgstr ""
+
+#: elementor-addons/elements/social/social.php:239,
+#: elementor-addons/elements/social/social.php:241,
+#: inc/widgets/social/social.php:154
+msgid "Social URL"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:17,
+#: inc/widgets/testimonials/testimonials.php:7
+msgid "Thim: Testimonials"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:36
+msgid "Testimonials Settings"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:43
+msgid "Select Style Testimonial"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:76,
+#: inc/widgets/testimonials/testimonials.php:51
+msgid "Lorem ipsum dolor sit amet"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:89,
+#: inc/widgets/testimonials/testimonials.php:65
+msgid "testimonial"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:108
+msgid "Number Column"
+msgstr ""
+
+#: elementor-addons/elements/testimonials/testimonials.php:121,
+#: inc/widgets/testimonials/testimonials.php:97
+msgid "Autoplay Timeout"
+msgstr ""
+
+#: elementor-addons/elements/tour/tour.php:17
+msgid "Thim: Tour"
+msgstr ""
+
+#: elementor-addons/elements/tour/tour.php:36
+msgid "Tour Settings"
+msgstr ""
+
+#: elementor-addons/elements/tour/tour.php:69
+msgid "Add your link here"
+msgstr ""
+
+#: elementor-addons/elements/tour/tour.php:78,
+#: elementor-addons/elements/tour/tour.php:80, inc/widgets/tour/tour.php:37
+msgid "Info Sale"
+msgstr ""
+
+#: elementor-addons/elements/tour/tour.php:91
+msgid "Add your price here"
+msgstr ""
+
+#: elementor-addons/elements/video/video.php:17, inc/widgets/video/video.php:9
+msgid "Thim: Video"
+msgstr ""
+
+#: elementor-addons/elements/video/video.php:93
+msgid "Select Cover Image"
+msgstr ""
+
+#: elementor-addons/elements/video/video.php:107,
+#: elementor-addons/elements/video/video.php:109,
+#: inc/widgets/video/video.php:68
+msgid "Video Button"
+msgstr ""
+
+#: elementor-addons/elements/video/video.php:134
+msgid "Select Logo Image"
+msgstr ""
+
+#: elementor-addons/elements/video/video.php:148
+msgid "Link Video"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:6,
+#: inc/admin/customizer-sections/event-archive.php:6,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:8
+msgid "Archive"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:16,
+#: inc/admin/customizer-sections/blog-frontpage.php:16,
+#: inc/admin/customizer-sections/blog-postpage.php:16,
+#: inc/admin/customizer-sections/blog-setting.php:16,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:18,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:18,
+#: inc/admin/customizer-sections/hotelbooking-share.php:15,
+#: inc/admin/customizer-sections/hotelbooking-single.php:18,
+#: inc/admin/customizer-sections/woocommerce-setting.php:16,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:21,
+#: inc/admin/customizer-sections/woocommerce-single.php:15
+msgid ""
+"This page is built by Thim Elementor Kit, you can edit and configure it in "
+"%s."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:16,
+#: inc/admin/customizer-sections/blog-frontpage.php:16,
+#: inc/admin/customizer-sections/blog-postpage.php:16,
+#: inc/admin/customizer-sections/blog-setting.php:16,
+#: inc/admin/customizer-sections/footer-copyright.php:15,
+#: inc/admin/customizer-sections/footer-options.php:16,
+#: inc/admin/customizer-sections/header-mainmenu.php:16,
+#: inc/admin/customizer-sections/header-mobile.php:17,
+#: inc/admin/customizer-sections/header-offcanvas.php:17,
+#: inc/admin/customizer-sections/header-setting.php:15,
+#: inc/admin/customizer-sections/header-stickymenu.php:17,
+#: inc/admin/customizer-sections/header-submenu.php:17,
+#: inc/admin/customizer-sections/header-toolbar.php:15,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:18,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:18,
+#: inc/admin/customizer-sections/hotelbooking-share.php:15,
+#: inc/admin/customizer-sections/hotelbooking-single.php:18,
+#: inc/admin/customizer-sections/woocommerce-setting.php:20,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:21,
+#: inc/admin/customizer-sections/woocommerce-single.php:15
+msgid "Thim Elementor Kit"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:29,
+#: inc/admin/customizer-sections/woocommerce-archive.php:14
+msgid "Archive Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:30
+msgid "Archive layout select."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:48
+msgid "Archive Hide Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:49
+msgid "Archive hiden title setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:53,
+#: inc/admin/customizer-sections/blog-archive.php:212,
+#: inc/admin/customizer-sections/blog-frontpage.php:53,
+#: inc/admin/customizer-sections/blog-postpage.php:53,
+#: inc/admin/customizer-sections/blog-postpage.php:214,
+#: inc/admin/customizer-sections/blog-setting.php:81,
+#: inc/admin/customizer-sections/blog-setting.php:100,
+#: inc/admin/customizer-sections/blog-setting.php:119,
+#: inc/admin/customizer-sections/blog-setting.php:138,
+#: inc/admin/customizer-sections/footer-copyright.php:32,
+#: inc/admin/customizer-sections/footer-options.php:113,
+#: inc/admin/customizer-sections/general-featured.php:20,
+#: inc/admin/customizer-sections/general-featured.php:50,
+#: inc/admin/customizer-sections/general-featured.php:133,
+#: inc/admin/customizer-sections/general-page-title.php:60,
+#: inc/admin/customizer-sections/general-sharing.php:21,
+#: inc/admin/customizer-sections/general-sharing.php:36,
+#: inc/admin/customizer-sections/general-sharing.php:51,
+#: inc/admin/customizer-sections/general-sharing.php:66,
+#: inc/admin/customizer-sections/general-styling-pattern.php:22,
+#: inc/admin/customizer-sections/header-offcanvas.php:35,
+#: inc/admin/customizer-sections/header-setting.php:52,
+#: inc/admin/customizer-sections/header-setting.php:77,
+#: inc/admin/customizer-sections/header-setting.php:200,
+#: inc/admin/customizer-sections/header-stickymenu.php:36,
+#: inc/admin/customizer-sections/header-toolbar.php:33,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:73,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:226,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:36,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:54,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:72,
+#: inc/admin/customizer-sections/hotelbooking-share.php:33,
+#: inc/admin/customizer-sections/hotelbooking-share.php:51,
+#: inc/admin/customizer-sections/hotelbooking-share.php:69,
+#: inc/admin/customizer-sections/hotelbooking-share.php:87,
+#: inc/admin/customizer-sections/hotelbooking-single.php:73,
+#: inc/admin/customizer-sections/hotelbooking-single.php:226,
+#: inc/admin/customizer-sections/hotelbooking-single.php:244,
+#: inc/admin/customizer-sections/hotelbooking-single.php:262,
+#: inc/admin/customizer-sections/hotelbooking-single.php:296,
+#: inc/admin/customizer-sections/hotelbooking-single.php:327,
+#: inc/admin/customizer-sections/woocommerce-archive.php:46,
+#: inc/admin/customizer-sections/woocommerce-setting.php:88,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:40,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:59,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:78,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:96,
+#: inc/admin/customizer-sections/woocommerce-single.php:51
+msgid "On"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:54,
+#: inc/admin/customizer-sections/blog-archive.php:213,
+#: inc/admin/customizer-sections/blog-frontpage.php:54,
+#: inc/admin/customizer-sections/blog-postpage.php:54,
+#: inc/admin/customizer-sections/blog-postpage.php:215,
+#: inc/admin/customizer-sections/blog-setting.php:82,
+#: inc/admin/customizer-sections/blog-setting.php:101,
+#: inc/admin/customizer-sections/blog-setting.php:120,
+#: inc/admin/customizer-sections/blog-setting.php:139,
+#: inc/admin/customizer-sections/footer-copyright.php:33,
+#: inc/admin/customizer-sections/footer-options.php:114,
+#: inc/admin/customizer-sections/general-featured.php:21,
+#: inc/admin/customizer-sections/general-featured.php:51,
+#: inc/admin/customizer-sections/general-featured.php:134,
+#: inc/admin/customizer-sections/general-page-title.php:61,
+#: inc/admin/customizer-sections/general-sharing.php:22,
+#: inc/admin/customizer-sections/general-sharing.php:37,
+#: inc/admin/customizer-sections/general-sharing.php:52,
+#: inc/admin/customizer-sections/general-sharing.php:67,
+#: inc/admin/customizer-sections/general-styling-pattern.php:23,
+#: inc/admin/customizer-sections/header-offcanvas.php:36,
+#: inc/admin/customizer-sections/header-setting.php:53,
+#: inc/admin/customizer-sections/header-setting.php:78,
+#: inc/admin/customizer-sections/header-setting.php:201,
+#: inc/admin/customizer-sections/header-stickymenu.php:37,
+#: inc/admin/customizer-sections/header-toolbar.php:34,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:74,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:227,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:37,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:55,
+#: inc/admin/customizer-sections/hotelbooking-setting.php:73,
+#: inc/admin/customizer-sections/hotelbooking-share.php:34,
+#: inc/admin/customizer-sections/hotelbooking-share.php:52,
+#: inc/admin/customizer-sections/hotelbooking-share.php:70,
+#: inc/admin/customizer-sections/hotelbooking-share.php:88,
+#: inc/admin/customizer-sections/hotelbooking-single.php:74,
+#: inc/admin/customizer-sections/hotelbooking-single.php:227,
+#: inc/admin/customizer-sections/hotelbooking-single.php:245,
+#: inc/admin/customizer-sections/hotelbooking-single.php:263,
+#: inc/admin/customizer-sections/hotelbooking-single.php:297,
+#: inc/admin/customizer-sections/hotelbooking-single.php:328,
+#: inc/admin/customizer-sections/woocommerce-archive.php:47,
+#: inc/admin/customizer-sections/woocommerce-setting.php:89,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:41,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:60,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:79,
+#: inc/admin/customizer-sections/woocommerce-sharing.php:97,
+#: inc/admin/customizer-sections/woocommerce-single.php:52
+msgid "Off"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:74
+msgid "Archive Top Image"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:75
+msgid "Select archive top image."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:107
+msgid "Archive Heading Background Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:108
+msgid "Setting archive heading background color."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:137
+msgid "Archive Heading Text Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:138
+msgid "Setting archive heading text color."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:167
+msgid "Archive Sub Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:168
+msgid "Archive sub title setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:188
+msgid "Archive Excerpt Length"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:189
+msgid ""
+"Enter the number of words you want to cut from the content to be the excerpt "
+"of archive page."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:207
+msgid "Show Read More"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-archive.php:208
+msgid "Show read more setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:6
+msgid "Blog Page"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:30,
+#: inc/admin/customizer-sections/blog-setting.php:30
+msgid "Blog page layout setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:49,
+#: inc/admin/customizer-sections/blog-postpage.php:49,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:68,
+#: inc/admin/customizer-sections/hotelbooking-single.php:68,
+#: inc/admin/customizer-sections/woocommerce-archive.php:34,
+#: inc/admin/customizer-sections/woocommerce-single.php:46
+msgid "Hide Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:50
+msgid "Hide title blog page setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:74,
+#: inc/admin/customizer-sections/blog-postpage.php:74,
+#: inc/admin/customizer-sections/general-page-title.php:77,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:135,
+#: inc/admin/customizer-sections/hotelbooking-single.php:135,
+#: inc/admin/customizer-sections/woocommerce-archive.php:56,
+#: inc/admin/customizer-sections/woocommerce-single.php:71
+msgid "Top Image"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:75,
+#: inc/admin/customizer-sections/general-page-title.php:78
+msgid "Select top image for blog page."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:107,
+#: inc/admin/customizer-sections/general-page-title.php:107,
+#: inc/admin/customizer-sections/woocommerce-single.php:97
+msgid "Heading Background Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:108
+msgid "Setting background color top heading blog page."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:137,
+#: inc/admin/customizer-sections/general-page-title.php:127
+msgid "Heading Text Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:138
+msgid "Setting color top heading blog page."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:168
+msgid "Enter blog page custom title."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-frontpage.php:189
+msgid "Enter blog page sub title."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:6
+msgid "Post & Page"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:29
+msgid "Single & Page Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:30
+msgid "Single & Page layout setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:50
+msgid "Hide title setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:75
+msgid "Top image for page and post setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:107
+msgid "Background Heading Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:108
+msgid "Setting heading background color post and page."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:137
+msgid "Heading Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:138
+msgid "Setting heading text color setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:168
+msgid "Enter your custom tile page and post."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:188
+msgid "Custom Sub Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:189
+msgid "Enter your custom sub tile page and post."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:210
+msgid "Show Recent Blog"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:211
+msgid "Show Recent Blog."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:227
+msgid "Related Columns"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-postpage.php:228
+msgid "Allow to select column related post."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:6,
+#: inc/admin/customizer-sections/footer-options.php:6,
+#: inc/admin/customizer-sections/woocommerce-setting.php:5
+msgid "Setting"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:49
+msgid "Grid Columns"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:50
+msgid "Allow to select a column grid."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:76
+msgid "Show Category"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:77
+msgid "Show category setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:95
+msgid "Show Date"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:96
+msgid "Show date setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:114
+msgid "Show Author"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:115
+msgid "Show author setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:133
+msgid "Show Comment"
+msgstr ""
+
+#: inc/admin/customizer-sections/blog-setting.php:134
+msgid "Show comment setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/blog.php:12
+msgid "Blog Setting"
+msgstr ""
+
+#: inc/admin/customizer-sections/event-archive.php:17
+msgid "Archive Event Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/event-archive.php:18
+msgid "Archive Event layout select."
+msgstr ""
+
+#: inc/admin/customizer-sections/event-archive.php:36
+msgid "Archive Event Layout Style"
+msgstr ""
+
+#: inc/admin/customizer-sections/event-archive.php:37
+msgid "Archive Event layout select style."
+msgstr ""
+
+#: inc/admin/customizer-sections/event-single.php:6,
+#: inc/admin/customizer-sections/hotelbooking-single.php:8
+msgid "Single"
+msgstr ""
+
+#: inc/admin/customizer-sections/event-single.php:16
+msgid "Single Event Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/event-single.php:17
+msgid "Single Event layout select."
+msgstr ""
+
+#: inc/admin/customizer-sections/event.php:12
+msgid "Events"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:5,
+#: inc/widgets/copyright/copyright.php:17
+msgid "Copyright"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:15,
+#: inc/admin/customizer-sections/footer-options.php:16
+msgid ""
+"This Footer is built by Thim Elementor Kit, you can edit and configure it in "
+"%s."
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:27
+msgid "Back To Top"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:28
+msgid "Show or hide back to top"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:45
+msgid "Style Back To Top"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:69
+msgid "Copyright Text Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:91,
+#: inc/admin/customizer-sections/header-offcanvas.php:94,
+#: inc/admin/customizer-sections/header-offcanvas.php:95
+msgid "Link Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-copyright.php:92
+msgid "Copyright Link Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:29,
+#: inc/admin/customizer-sections/footer-options.php:30
+msgid "Footer Background Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:52
+msgid "Background footer images"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:53
+msgid "Upload your background footer."
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:67
+msgid "Colors Footer Settings"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:71,
+#: inc/widgets/button/button.php:17, inc/widgets/feature/feature.php:19,
+#: inc/widgets/feature/feature.php:20, inc/widgets/info-sale/info-sale.php:42,
+#: inc/widgets/info-sale/info-sale.php:43,
+#: inc/widgets/list-html/list-html.php:19,
+#: inc/widgets/list-html/list-html.php:20,
+#: inc/widgets/list-video/list-video.php:81,
+#: inc/widgets/list-video/list-video.php:82,
+#: inc/widgets/list-video/list-video.php:113,
+#: inc/widgets/list-video/list-video.php:114,
+#: inc/widgets/list-video/list-video.php:147,
+#: inc/widgets/list-video/list-video.php:148
+msgid "Text"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:73
+msgid "Line"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:108
+msgid "Footer Style New"
+msgstr ""
+
+#: inc/admin/customizer-sections/footer-options.php:109
+msgid "Turn On/Off Footer style new."
+msgstr ""
+
+#: inc/admin/customizer-sections/footer.php:12
+msgid "Footer Setting"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-404.php:6
+msgid "404"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-404.php:16
+msgid "Image 404"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-404.php:17
+msgid "Select image file for 404."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-404.php:27
+msgid "Custom Text"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-404.php:28
+msgid "Enter custom text for 404."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-404.php:30
+msgid "Sorry, we couldn't find the page you're looking for."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:5
+msgid "Featured"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:15
+msgid "RTL Support"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:16
+msgid "Enable/Disable setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:30
+msgid "Preload Type"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:31
+msgid "Preload type select."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:35
+msgid "CSS 3"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:45
+msgid "Preload Type Css Circle"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:46
+msgid "Select Preload Type Css Circle."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:67
+msgid "Preload Image"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:68
+msgid "Preload image setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:86
+msgid "Preload Background"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:87
+msgid "Preload background color setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:106
+msgid "Enter your ID Google Analytics"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:107
+msgid "Enter your ID Google Analytics."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:118
+msgid "Body Custom Class"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:119
+msgid "Enter body custom class."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:129
+msgid "Border Radius"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:136
+msgid ""
+"Enable border radius in some places (List Room, Button, Shop, Blog .....)"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:144
+msgid "Border Radius Size"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:153
+msgid "Global - Default"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:154
+msgid "Global - Big"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-featured.php:155,
+#: inc/widgets/button/button.php:9
+msgid "Button"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:9
+msgid "Allows you to add, remove, change logo on your site. "
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:20
+msgid "Sticky Logo"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:21
+msgid "Allows you to add, remove, change sticky logo on your site. "
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:32
+msgid "Mobile Logo"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:33
+msgid "Allows you to add, remove, change mobile logo on your site. "
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:43
+msgid "Logo width"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-logo.php:44
+msgid ""
+"Allows you to assign a value for logo width. Example: 10px, 3em, 48%, 90vh "
+"etc."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:5
+msgid "Page Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:31
+msgid "Choose Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:32
+msgid "Choose Layout."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:55
+msgid "Hide Breadcrumb"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:56
+msgid "hiden breadcrumb setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:108
+msgid "Setting background color top heading."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-page-title.php:128
+msgid "Setting color top heading."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:5,
+#: inc/admin/customizer-sections/hotelbooking-share.php:5
+msgid "Sharing"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:17
+msgid "Share Facebook"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:18
+msgid "Share on facebook."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:32
+msgid "Share Twitter"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:33
+msgid "Share on twitter."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:47
+msgid "Share Google"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:48
+msgid "Share on Google."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:62
+msgid "Share Pinterest"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-sharing.php:63
+msgid "Share on Pinterest."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:5
+msgid "Color Site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:15
+msgid "Background Site Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:16
+msgid "Setting background site setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:35
+msgid "Primary Color Your Site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:36
+msgid "Setting primary color your site."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:133
+msgid "Border Site Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:134
+msgid "Setting border site setting."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:146
+msgid "Button Text Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-color.php:147
+msgid "Allows you to choose a button text color for your site."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-layout.php:16
+msgid "Select A Layout Your Site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-layout.php:17
+msgid "Select a layout your site you want."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-layout.php:31
+msgid "Max width container"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-layout.php:32
+msgid ""
+"Allow to assign a value for body width. Example: 10px, 3em, 48%, 90vh, ..."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:6
+msgid "Pattern"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:17
+msgid "Use Background Pattern"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:18
+msgid "Use background pattern if you want."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:32
+msgid "Select Pattern"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:33
+msgid "Allows you to choose a pattern for site."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:68
+msgid "Select Image for background site."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:78
+msgid "Background Repeat"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:79
+msgid "Select background repeat."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:85
+msgid "repeat"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:86
+msgid "repeat-x"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:87
+msgid "repeat-y"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:88
+msgid "no-repeat"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:97
+msgid "Background Position"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:98
+msgid "Select type background position."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:104
+msgid "Left Top"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:105
+msgid "Left Center"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:106
+msgid "Left Bottom"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:107
+msgid "Right Top"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:108
+msgid "Right Center"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:109
+msgid "Right Bottom"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:110
+msgid "Center Top"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:111
+msgid "Center Center"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:112
+msgid "Center Bottom"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:121
+msgid "Background Attachment"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:122
+msgid "Select background attachment for site."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:128
+msgid "scroll"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:129
+msgid "fixed"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:130
+msgid "local"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:131,
+#: inc/admin/customizer-sections/general-styling-pattern.php:152,
+#: inc/widgets/heading/heading.php:128
+msgid "initial"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:132,
+#: inc/admin/customizer-sections/general-styling-pattern.php:151,
+#: inc/widgets/heading/heading.php:127
+msgid "inherit"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:141
+msgid "Background Size"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:142
+msgid "Select background size for site."
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:148
+msgid "100% 100%"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:149
+msgid "contain"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-styling-pattern.php:150
+msgid "cover"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:17
+msgid "Headings"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:21
+msgid "Heading Font-Family"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:22
+msgid "Allows you to select font-family for headings (h1, h2, h3, h4, h5, h6)"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:69
+msgid "Heading 1"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:70
+msgid "Allows you to select all font properties of H1 tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:100
+msgid "Heading 2"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:101
+msgid "Allows you to select all font properties of H2 tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:131
+msgid "Heading 3"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:132
+msgid "Allows you to select all font properties of H3 tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:162
+msgid "Heading 4"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:163
+msgid "Allows you to select all font properties of H4 tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:193
+msgid "Heading 5"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:194
+msgid "Allows you to select all font properties of H5 tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:224
+msgid "Heading 6"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography-heading.php:225
+msgid "Allows you to select all font properties of H6 tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography.php:13
+msgid "Typography"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography.php:26
+msgid "Body"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography.php:30
+msgid "Body Font"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography.php:31
+msgid "Allows you to select all font properties of body tag for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography.php:81
+msgid "Button Typography"
+msgstr ""
+
+#: inc/admin/customizer-sections/general-typography.php:82
+msgid "Allows you to select all font properties of button for your site"
+msgstr ""
+
+#: inc/admin/customizer-sections/general.php:12
+msgid "General"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:6
+msgid "Main Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:16,
+#: inc/admin/customizer-sections/header-mobile.php:17,
+#: inc/admin/customizer-sections/header-offcanvas.php:17,
+#: inc/admin/customizer-sections/header-setting.php:15,
+#: inc/admin/customizer-sections/header-stickymenu.php:17,
+#: inc/admin/customizer-sections/header-submenu.php:17,
+#: inc/admin/customizer-sections/header-toolbar.php:15
+msgid ""
+"This header is built by Thim Elementor Kit, you can edit and configure it in "
+"%s."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:30
+msgid "Pick a background color for main menu. It is working only header 2."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:53
+msgid "Pick a text color for main menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:77,
+#: inc/admin/customizer-sections/header-mobile.php:100
+msgid "Text Hover color"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:78
+msgid "Pick a text hover color for main menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:104
+msgid "Fonts Main Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mainmenu.php:105
+msgid "Allows you to select all font font properties for main menu. "
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mobile.php:7
+msgid "Mobile Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mobile.php:30
+msgid "Color Mobile Menu Icon"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mobile.php:53
+msgid "Background color mobile menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mobile.php:54
+msgid "Pick a background color for mobile menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mobile.php:77
+msgid "Pick a text color for mobile menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-mobile.php:101
+msgid "Pick a text hover color for mobile menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-offcanvas.php:30,
+#: inc/admin/customizer-sections/header-offcanvas.php:31
+msgid "Show Offcanvas"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-offcanvas.php:117,
+#: inc/admin/customizer-sections/header-offcanvas.php:118,
+#: inc/widgets/counters-box/counters-box.php:31
+msgid "Icon"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:5
+msgid "Header"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:28
+msgid "Select a Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:29
+msgid "Select a Layout for header"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:47
+msgid " Full Width"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:48
+msgid "Turn On/Off full width header."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:72
+msgid "Header Overlay"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:73
+msgid "Turn On/Off header overlay."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:90,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:161,
+#: inc/admin/customizer-sections/hotelbooking-single.php:161
+msgid "Header Background"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:91,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:162,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:192,
+#: inc/admin/customizer-sections/hotelbooking-single.php:162,
+#: inc/admin/customizer-sections/hotelbooking-single.php:192
+msgid "Background color for header."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:113
+msgid "Header Text Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:114
+msgid "Text color for header version 2."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:136
+msgid "Header Color Hover"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:137
+msgid "Header color hover for header version 2."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:159
+msgid "Fonts"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:160
+msgid "Allows you to select all font font properties for header. "
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:195
+msgid "Header Search Display"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-setting.php:196
+msgid "Turn On/Off header search display."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:7
+msgid "Sticky Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:30
+msgid "Menu Sticky"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:31
+msgid "Turn On/Off menu sticky when up scroll mouse."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:49
+msgid "Config Sticky Menu?"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:53
+msgid "The same with main menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:67
+msgid "Header Sticky Background"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:68
+msgid "Background color for menu sticky."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:91
+msgid "Header Text/Link Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:92
+msgid "Header text color for menu sticky."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:117
+msgid "Header Text/Link Color Hover"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-stickymenu.php:118
+msgid "Header text color for menu sticky hover."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:7
+msgid "Sub Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:30
+msgid "Header Background Sub Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:31
+msgid "Background color for sub menu."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:54
+msgid "Color Border Bottom"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:55
+msgid "Color Border Bottom for sub menu."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:78
+msgid "Text/Link Color Sub Menu"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:79
+msgid "Text color for sub menu."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:104
+msgid "Text/Link Sub Menu Color Hover"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-submenu.php:105
+msgid "Text color for sub menu hover."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:28
+msgid "Show Toolbar"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:29
+msgid "Turn On toolbar header."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:45
+msgid "Font size"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:46
+msgid "Input font size toolbar."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:70
+msgid "Toolbar color"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:71
+msgid "Color for toolbar header no sticky."
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:93
+msgid "Toolbar color hover"
+msgstr ""
+
+#: inc/admin/customizer-sections/header-toolbar.php:94
+msgid "Color hover for toolbar header no sticky."
+msgstr ""
+
+#: inc/admin/customizer-sections/header.php:12
+msgid "Header Settings"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:50
+msgid "Style Rooms"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:51
+msgid "Select Style Rooms."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:69,
+#: inc/admin/customizer-sections/hotelbooking-single.php:69,
+#: inc/admin/customizer-sections/woocommerce-archive.php:35,
+#: inc/admin/customizer-sections/woocommerce-single.php:47
+msgid "Hide/show title."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:93,
+#: inc/admin/customizer-sections/hotelbooking-archive.php:94,
+#: inc/admin/customizer-sections/hotelbooking-single.php:94
+msgid "Hotel Booking Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:136,
+#: inc/admin/customizer-sections/hotelbooking-single.php:136
+msgid "Select Image top header for our team page."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:191,
+#: inc/admin/customizer-sections/hotelbooking-single.php:191,
+#: inc/admin/customizer-sections/woocommerce-archive.php:106,
+#: inc/admin/customizer-sections/woocommerce-single.php:127
+msgid "Text Color Heading"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:221
+msgid "Enable Sort"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-archive.php:222
+msgid "Enable/Disable Sort."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:8,
+#: inc/widgets/google-map/google-map.php:87
+msgid "Settings"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:31
+msgid "Show Children"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:32
+msgid "Show children if is On."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:49
+msgid "Show Adults"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:50
+msgid "Show adults if is On."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:67
+msgid "Show More Info Room"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-setting.php:68
+msgid "Show More Info Room get from Excerpt room."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-share.php:29
+msgid "Show the facebook sharing option in hotel."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-share.php:47
+msgid "Show the Twitter sharing option in hotel."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-share.php:65
+msgid "Show the Google sharing option in hotel."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-share.php:83
+msgid "Show the Pinterest sharing option in hotel."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:30,
+#: inc/admin/customizer-sections/hotelbooking-single.php:31
+msgid "Single Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:49
+msgid "Single Style Content"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:50
+msgid "Allow to choose a Style to display for all single post pages."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:96
+msgid "Sailing Hotel"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:221
+msgid "Hide Description"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:222
+msgid "Hide/show Description."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:239
+msgid "Hide Additional Information"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:240
+msgid "Hide/show Additional Information."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:257
+msgid "Hide Reviews"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:258
+msgid "Hide/show Reviews."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:291
+msgid "Show book email"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:292
+msgid "Hide/show book email."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:309,
+#: inc/admin/customizer-sections/hotelbooking-single.php:310
+msgid "Contact Form 7 Shortcode ID"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:322
+msgid "Show Form Reservation on Footer"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:346
+msgid "Top Content Background"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:347
+msgid "Background color for content top single room."
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:369
+msgid "Top Content Color"
+msgstr ""
+
+#: inc/admin/customizer-sections/hotelbooking-single.php:370
+msgid "Color for content top single room."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:57
+msgid "Select Image top header for shop page."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:79
+msgid "Top Background"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:80,
+#: inc/admin/customizer-sections/woocommerce-archive.php:107,
+#: inc/admin/customizer-sections/woocommerce-single.php:128
+msgid "Background color for heading."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:133
+msgid "Type Pagination"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:134
+msgid "Select Type Pagination."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:148,
+#: inc/admin/customizer-sections/woocommerce-archive.php:149,
+#: inc/admin/customizer-sections/woocommerce-single.php:157,
+#: inc/admin/customizer-sections/woocommerce-single.php:158
+msgid "Product Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:166,
+#: inc/admin/customizer-sections/woocommerce-single.php:178,
+#: inc/admin/customizer-sections/woocommerce-single.php:179
+msgid "Product Sub Title"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-archive.php:167
+msgid "Product sub title"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-setting.php:61
+msgid "Products Per Page"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-setting.php:62
+msgid "Choose the number of products per page."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-setting.php:82
+msgid "Show Quick View"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-setting.php:83
+msgid "Allows you to enable or disable quick view."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:12
+msgid "Sharing Product"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:34
+msgid "Hidden Facebook"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:35
+msgid "Show the facebook sharing option in product."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:53
+msgid "Hidden Twitter"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:54
+msgid "Show the Twitter sharing option in product."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:72
+msgid "Hidden Google"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:73
+msgid "Show the Google sharing option in product."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:90
+msgid "Hidden Pinterest"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-sharing.php:91
+msgid "Show the Pinterest sharing option in product."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-single.php:6
+msgid "Single Product"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-single.php:27
+msgid "Single Product Layout"
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-single.php:72
+msgid "Select Image top header for single shop page."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce-single.php:98
+msgid "Heading background color."
+msgstr ""
+
+#: inc/admin/customizer-sections/woocommerce.php:11
+msgid "WooCommerce"
+msgstr ""
+
+#: inc/admin/installer/installer.php:433
+msgid "%s Theme notice!"
+msgstr ""
+
+#: inc/admin/installer/installer.php:435
+msgid ""
+"Installed the theme successfully. <a href=\"%s\">Enable Thim Core to start "
+"now!</a>"
+msgstr ""
+
+#: inc/admin/installer/installer.php:512, inc/admin/installer/installer.php:682
+msgid "Thim Core Installer"
+msgstr ""
+
+#: inc/admin/installer/installer.php:684
+msgid "Please follow the instructions below. Thanks for choosing %s theme!"
+msgstr ""
+
+#: inc/admin/installer/installer.php:701
+msgid "Your site have already installed Thim Core!"
+msgstr ""
+
+#: inc/admin/installer/installer.php:703
+msgid ""
+"<button data-href=\"%s\" class=\"thim-button-link button button-primary\">"
+"Return to Dashboard</button>"
+msgstr ""
+
+#: inc/admin/installer/installer.php:726
+msgid "Install and activate"
+msgstr ""
+
+#: inc/admin/installer/installer.php:750
+msgid "Installing Thim Core"
+msgstr ""
+
+#: inc/admin/installer/installer.php:760
+msgid "Activating Thim Core"
+msgstr ""
+
+#: inc/admin/installer/installer.php:762
+msgid "Activating..."
+msgstr ""
+
+#: inc/admin/installer/installer.php:784
+msgid "Activating Thim Core successfully!"
+msgstr ""
+
+#: inc/admin/installer/installer.php:786
+msgid "You are redirecting to %s theme dashboard..."
+msgstr ""
+
+#: inc/admin/installer/installer.php:798
+msgid "Activating Thim Core failed!"
+msgstr ""
+
+#: inc/admin/installer/installer.php:800
+msgid "Something went wrong!"
+msgstr ""
+
+#: inc/admin/installer/installer.php:803
+msgid "Activate again"
+msgstr ""
+
+#: inc/admin/installer/installer.php:833
+msgid "Configuration Check"
+msgstr ""
+
+#: inc/admin/installer/installer.php:839
+msgid "Server Info"
+msgstr ""
+
+#: inc/admin/installer/installer.php:844
+msgid "PHP Version"
+msgstr ""
+
+#: inc/admin/installer/installer.php:848
+msgid "%1$s - We recommend a minimum PHP version of 5.6. See: %2$s"
+msgstr ""
+
+#: inc/admin/installer/installer.php:848
+msgid "How to update your PHP version"
+msgstr ""
+
+#: inc/admin/installer/installer.php:857
+msgid "PHP Memory Limit"
+msgstr ""
+
+#: inc/admin/installer/installer.php:861
+msgid ""
+"<strong>%1$s</strong> - We recommend setting memory to at least <strong>"
+"128MB</strong>. To learn how, see: <a href=\"%2$s\" target=\"_blank\">"
+"Increasing memory allocated to PHP.</a>"
+msgstr ""
+
+#: inc/admin/installer/installer.php:870
+msgid "cURL version"
+msgstr ""
+
+#: inc/admin/installer/installer.php:876
+msgid "Plugins directory"
+msgstr ""
+
+#: inc/admin/installer/installer.php:884
+msgid "Plugins directory writable"
+msgstr ""
+
+#: inc/admin/installer/installer.php:900
+msgid ""
+"Please follow those instructions above to make sure your server is ready to "
+"use %1$s theme. If you need assistance, please get our support <a "
+"href=\"%2$s\" target=\"_blank\">here</a>."
+msgstr ""
+
+#: inc/admin/installer/installer.php:920
+msgid "Thim Core Installer &lsaquo; %s"
+msgstr ""
+
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:400,
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:400,
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:448,
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:448
+msgid "Remove"
+msgstr ""
+
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:413,
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:413
+msgid "Add"
+msgstr ""
+
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:771
+msgid "Upload Image"
+msgstr ""
+
+#: inc/libs/Tax-meta-class/Tax-meta-class.php:769
+msgid "Remove Image"
+msgstr ""
+
+#: inc/widgets/box/box.php:9
+msgid "Add image to box"
+msgstr ""
+
+#: inc/widgets/box/box.php:17
+msgid "Style box image"
+msgstr ""
+
+#: inc/widgets/box/box.php:23, inc/widgets/gallery-images/gallery-images.php:25
+msgid "Select style Box image."
+msgstr ""
+
+#: inc/widgets/box/box.php:60, inc/widgets/box/box.php:69,
+#: inc/widgets/heading/heading.php:33, inc/widgets/heading/heading.php:42,
+#: inc/widgets/heading/heading.php:159, inc/widgets/shortcode/shortcode.php:19
+msgid "Default value"
+msgstr ""
+
+#: inc/widgets/box/box.php:83, inc/widgets/single-images/single-images.php:26
+msgid ""
+"Enter image size. Example: \"thumbnail\", \"medium\", \"large\", \"full\" or "
+"other sizes defined by current theme. Alternatively enter image size in "
+"pixels: 200x100 (Width x Height). Leave empty to use \"thumbnail\" size."
+msgstr ""
+
+#: inc/widgets/box/box.php:88, inc/widgets/single-images/single-images.php:31
+msgid "Enter URL if you want this image to have a link."
+msgstr ""
+
+#: inc/widgets/button/button.php:30
+msgid "New Window"
+msgstr ""
+
+#: inc/widgets/button/button.php:31
+msgid "This Window"
+msgstr ""
+
+#: inc/widgets/button/button.php:55
+msgid "Button Color"
+msgstr ""
+
+#: inc/widgets/column-post/column-post.php:13
+msgid "Thim: Post Column"
+msgstr ""
+
+#: inc/widgets/column-post/column-post.php:15
+msgid "Show Post Column"
+msgstr ""
+
+#: inc/widgets/column-post/column-post.php:23,
+#: inc/widgets/list-post/list-post.php:83
+msgid "Select Categories"
+msgstr ""
+
+#: inc/widgets/column-post/column-post.php:34
+msgid "Column"
+msgstr ""
+
+#: inc/widgets/column-post/column-post.php:43,
+#: inc/widgets/column-post/column-post.php:53,
+#: inc/widgets/list-post/list-post.php:116,
+#: inc/widgets/list-post/list-post.php:126
+msgid "Order by"
+msgstr ""
+
+#: inc/widgets/counters-box/counters-box.php:11
+msgid "Counters Box"
+msgstr ""
+
+#: inc/widgets/counters-box/counters-box.php:20
+msgid "Counters label"
+msgstr ""
+
+#: inc/widgets/counters-box/counters-box.php:35
+msgid "Border Color Icon"
+msgstr ""
+
+#: inc/widgets/counters-box/counters-box.php:40
+msgid "Counters Box Icon"
+msgstr ""
+
+#: inc/widgets/empty-space/empty-space.php:9
+msgid "Thim: Empty Space"
+msgstr ""
+
+#: inc/widgets/empty-space/empty-space.php:11
+msgid "Add space width custom height"
+msgstr ""
+
+#: inc/widgets/empty-space/empty-space.php:19,
+#: inc/widgets/google-map/google-map.php:95
+msgid "Height"
+msgstr ""
+
+#: inc/widgets/empty-space/empty-space.php:21
+msgid "Enter empty space height."
+msgstr ""
+
+#: inc/widgets/feature/feature.php:9
+msgid "Thim: Feature"
+msgstr ""
+
+#: inc/widgets/feature/feature.php:11
+msgid "Add Feature html"
+msgstr ""
+
+#: inc/widgets/gallery/gallery.php:7
+msgid "Thim: Filter Gallery "
+msgstr ""
+
+#: inc/widgets/gallery/gallery.php:9
+msgid "gallery"
+msgstr ""
+
+#: inc/widgets/gallery-images/gallery-images.php:9
+msgid "Thim: Gallery Images"
+msgstr ""
+
+#: inc/widgets/gallery-images/gallery-images.php:11
+msgid "Add gallery image"
+msgstr ""
+
+#: inc/widgets/gallery-images/gallery-images.php:19
+msgid "Style image gallery"
+msgstr ""
+
+#: inc/widgets/gallery-images/gallery-images.php:41
+msgid ""
+"Enter image size. Example: \"thumbnail\", \"medium\", \"large\", \"full\""
+msgstr ""
+
+#: inc/widgets/gallery-images/gallery-images.php:58
+msgid "Text show"
+msgstr ""
+
+#: inc/widgets/gallery-images/gallery-images.php:59
+msgid " Voted \"Top 100 Hotels in the World 2017\" by Travel & Leisure"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:9
+msgid "A Google Maps widget."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:34
+msgid "Get Map By"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:76
+msgid "Map center"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:77
+msgid ""
+"The name of a place, town, city, or even a country. Can be an exact address "
+"too."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:89
+msgid "Set map display options."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:99
+msgid "Zoom level"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:100
+msgid "A value from 0 (the world) to 21 (street level)."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:111
+msgid "Scroll to zoom"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:112
+msgid "Allow scrolling over the map to zoom in or out."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:123
+msgid "Allow dragging the map to move it around."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:135
+msgid "Use markers to identify points of interest on the map."
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:154
+msgid "Marker positions"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:155
+msgid "Marker"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:168
+msgid "Google map API"
+msgstr ""
+
+#: inc/widgets/google-map/google-map.php:169
+msgid ""
+"Enter API google map of you or create new API: https://developers.google."
+"com/maps/documentation/javascript/get-api-key"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:9,
+#: inc/widgets/single-images/single-images.php:11
+msgid "Add heading text"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:18
+msgid "Style heading"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:24
+msgid "Select style heading."
+msgstr ""
+
+#: inc/widgets/heading/heading.php:41,
+#: inc/widgets/testimonials/testimonials.php:35
+msgid "Heading Text"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:54
+msgid "Text Heading color"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:65, inc/widgets/icon-box/icon-box.php:36
+msgid "h2"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:66, inc/widgets/icon-box/icon-box.php:37
+msgid "h3"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:67, inc/widgets/icon-box/icon-box.php:38
+msgid "h4"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:68, inc/widgets/icon-box/icon-box.php:39
+msgid "h5"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:69, inc/widgets/icon-box/icon-box.php:40
+msgid "h6"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:75, inc/widgets/icon-box/icon-box.php:46
+msgid "Font Heading"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:81, inc/widgets/icon-box/icon-box.php:51
+msgid "Select Font heading."
+msgstr ""
+
+#: inc/widgets/heading/heading.php:101, inc/widgets/icon-box/icon-box.php:71,
+#: inc/widgets/icon-box/icon-box.php:125
+msgid "custom font size"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:120, inc/widgets/icon-box/icon-box.php:91,
+#: inc/widgets/icon-box/icon-box.php:145
+msgid "Select Custom Font Weight"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:129
+msgid "italic"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:130
+msgid "normal"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:131
+msgid "oblique"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:133
+msgid "Select Custom Font Style"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:158
+msgid "Description Text"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:168
+msgid "Show button heading"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:174
+msgid "Show button for heading."
+msgstr ""
+
+#: inc/widgets/heading/heading.php:195
+msgid "Link Button Heading"
+msgstr ""
+
+#: inc/widgets/heading/heading.php:204
+msgid "Link Target Button"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:17
+msgid "Hotel Room Slider"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:25
+msgid "Style Layout Room"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:39
+msgid "Show Room By"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:69
+msgid "Room ID list"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:81, inc/widgets/tour/tour.php:50
+msgid "Number of items"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:97
+msgid "Show text all room"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:103
+msgid "Show text all for room."
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:117
+msgid "Link To Room"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:118
+msgid "Add link you want."
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:127
+msgid "Text Link All Room"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:128
+msgid "Text Link All Room."
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:150
+msgid "Show pagination"
+msgstr ""
+
+#: inc/widgets/hotel-room/hotel-room.php:162
+msgid "Show navigation"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:9
+msgid "Add icon box"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:17
+msgid "Title Options"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:24
+msgid "Provide the title for this icon box."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:42
+msgid "Select size heading."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:59
+msgid "Custom Heading Option"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:96
+msgid "Margin Bottom Value"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:117
+msgid "Provide the description for this icon box."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:156
+msgid "Link Icon Box"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:162
+msgid "Add Link"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:163
+msgid "Provide the link that will be applied to this icon box."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:168
+msgid "Apply link to:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:174
+msgid "Select whether to use color for icon or not."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:183
+msgid "Option Button Read More"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:195
+msgid "Customize the read more text."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:200
+msgid "Text Color Read More"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:201, inc/widgets/icon-box/icon-box.php:221
+msgid "Select whether to use text color for Read More Text or default."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:206
+msgid "Border Color Read More Text:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:207
+msgid "Select whether to use border color for Read More Text or none."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:213
+msgid "Background Color Read More Text:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:214
+msgid "Select whether to use background color for Read More Text or default."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:220
+msgid "Text Hover Color Read More"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:227
+msgid "Background Hover Color Read More Text:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:228
+msgid ""
+"Select whether to use background color when hover Read More Text or default."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:240
+msgid "Icon to display:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:254
+msgid "Font 7 Stroke Icon"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:266, inc/widgets/icon-box/icon-box.php:295
+msgid "Select the icon from the list."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:273, inc/widgets/icon-box/icon-box.php:302
+msgid "Icon Font Size "
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:276, inc/widgets/icon-box/icon-box.php:305
+msgid "Select the icon font size."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:323
+msgid "Upload Image Icon:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:324
+msgid "Upload the custom image icon."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:339
+msgid "Color Options"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:346
+msgid "Select Icon Color:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:347
+msgid "Select the icon color."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:351
+msgid "Icon Border Color:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:352
+msgid "Select the color for icon border."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:357
+msgid "Icon Background Color:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:358
+msgid "Select the color for icon background."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:363
+msgid "Hover Icon Color:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:364
+msgid "Select the color hover for icon."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:369
+msgid "Hover Icon Border Color:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:370
+msgid "Select the color hover for icon border."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:376
+msgid "Hover Icon Background Color:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:377
+msgid "Select the color hover for icon background ."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:384
+msgid "Layout Options"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:390
+msgid "Icon Shape"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:400
+msgid "Box Style:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:407
+msgid ""
+"Select icon position. Icon box style will be changed according to the icon "
+"position."
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:412
+msgid "Text Align Shortcode:"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:438
+msgid "Select video"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:449, inc/widgets/video/video.php:57
+msgid "Select cover image"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:460
+msgid "Video Background Options"
+msgstr ""
+
+#: inc/widgets/icon-box/icon-box.php:480
+msgid "Auto Hidden"
+msgstr ""
+
+#: inc/widgets/info-sale/info-sale.php:11
+msgid "Add info sale"
+msgstr ""
+
+#: inc/widgets/info-sale/info-sale.php:19,
+#: inc/widgets/testimonials/testimonials.php:18
+msgid "Style testimonial"
+msgstr ""
+
+#: inc/widgets/info-sale/info-sale.php:22
+msgid "Default Style"
+msgstr ""
+
+#: inc/widgets/list-html/list-html.php:9
+msgid "Thim: List Html Two Columns"
+msgstr ""
+
+#: inc/widgets/list-html/list-html.php:11
+msgid "Add html"
+msgstr ""
+
+#: inc/widgets/list-post/list-post.php:19
+msgid "Thim: List Posts"
+msgstr ""
+
+#: inc/widgets/list-post/list-post.php:21
+msgid "Show Post"
+msgstr ""
+
+#: inc/widgets/list-post/list-post.php:46,
+#: inc/widgets/single-post/single-post.php:31
+msgid "From Blog"
+msgstr ""
+
+#: inc/widgets/list-post/list-post.php:51,
+#: inc/widgets/single-post/single-post.php:89
+msgid "Position title"
+msgstr ""
+
+#: inc/widgets/list-post/list-post.php:71
+msgid "Lastest New"
+msgstr ""
+
+#: inc/widgets/list-post/list-post.php:89
+msgid "Select Image Size"
+msgstr ""
+
+#: inc/widgets/list-video/list-video.php:11
+msgid "List video player widget."
+msgstr ""
+
+#: inc/widgets/list-video/list-video.php:49,
+#: inc/widgets/list-video/list-video.php:86
+msgid " Title"
+msgstr ""
+
+#: inc/widgets/list-video/list-video.php:97
+msgid "Play now"
+msgstr ""
+
+#: inc/widgets/main-slider/main-slider.php:9
+msgid "Thim: Main SLider"
+msgstr ""
+
+#: inc/widgets/main-slider/main-slider.php:11
+msgid "Show main slider widget."
+msgstr ""
+
+#: inc/widgets/main-slider/main-slider.php:19, inc/widgets/video/video.php:77
+msgid "Select background image"
+msgstr ""
+
+#: inc/widgets/mini-cart-room/mini-cart-room.php:9
+msgid "Show mini cart room widget"
+msgstr ""
+
+#: inc/widgets/mini-cart-room/mini-cart-room.php:19
+msgid "Your Book"
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:9
+msgid "Show search room widget"
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:18
+msgid "Style Search Form"
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:24
+msgid "Select style search form."
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:33
+msgid "Your Reservation"
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:51
+msgid "Select background image for widget"
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:60
+msgid "Show Child On Search New Demo 8"
+msgstr ""
+
+#: inc/widgets/search-room/search-room.php:68
+msgid "Show Room"
+msgstr ""
+
+#: inc/widgets/shortcode/shortcode.php:7
+msgid "Thim: Shortcode"
+msgstr ""
+
+#: inc/widgets/shortcode/shortcode.php:9
+msgid "Add Shortcode"
+msgstr ""
+
+#: inc/widgets/shortcode/shortcode.php:23
+msgid "Shortcode"
+msgstr ""
+
+#: inc/widgets/single-images/single-images.php:9
+msgid "Thim: Single Images"
+msgstr ""
+
+#: inc/widgets/single-images/single-images.php:43
+msgid "Image alignment"
+msgstr ""
+
+#: inc/widgets/single-post/single-post.php:9
+msgid "Show Single Post"
+msgstr ""
+
+#: inc/widgets/single-post/single-post.php:49
+msgid "Show  Text Link"
+msgstr ""
+
+#: inc/widgets/single-post/single-post.php:101
+msgid "Post ID"
+msgstr ""
+
+#: inc/widgets/single-post/single-post.php:105
+msgid "Content position"
+msgstr ""
+
+#: inc/widgets/social/social.php:9
+msgid "Thim: Social Links"
+msgstr ""
+
+#: inc/widgets/social/social.php:11
+msgid "Social Links"
+msgstr ""
+
+#: inc/widgets/social/social.php:27
+msgid "old"
+msgstr ""
+
+#: inc/widgets/social/social.php:39
+msgid "Facebook Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:48
+msgid "Twitter Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:57
+msgid "Google Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:66
+msgid "Dribble Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:75
+msgid "Linked in Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:84
+msgid "Pinterest Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:93
+msgid "Digg Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:102
+msgid "Youtube Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:111
+msgid "Instagram Url"
+msgstr ""
+
+#: inc/widgets/social/social.php:120
+msgid "Social List"
+msgstr ""
+
+#: inc/widgets/social/social.php:121
+msgid "Social"
+msgstr ""
+
+#: inc/widgets/social/social.php:170
+msgid "rel Attribute"
+msgstr ""
+
+#: inc/widgets/social/social.php:173
+msgid "nofollow"
+msgstr ""
+
+#: inc/widgets/testimonials/testimonials.php:9
+msgid "Testimonial ThimPress."
+msgstr ""
+
+#: inc/widgets/testimonials/testimonials.php:36
+msgid "Testimonials"
+msgstr ""
+
+#: inc/widgets/testimonials/testimonials.php:50
+msgid "Description "
+msgstr ""
+
+#: inc/widgets/testimonials/testimonials.php:64
+msgid "Background Title "
+msgstr ""
+
+#: inc/widgets/testimonials/testimonials.php:78
+msgid "Number Posts"
+msgstr ""
+
+#: inc/widgets/testimonials/testimonials.php:83
+msgid "Number Colums"
+msgstr ""
+
+#: inc/widgets/tour/tour.php:7
+msgid "Thim: Tours Slider"
+msgstr ""
+
+#: inc/widgets/tour/tour.php:9
+msgid "Add Tour Slider"
+msgstr ""
+
+#: inc/widgets/tour/tour.php:17, inc/widgets/tour/tour.php:18
+msgid "Tours"
+msgstr ""
+
+#: inc/widgets/tour/tour.php:43
+msgid "Price and Currency symbol per night"
+msgstr "Цена и символ валюты за ночь"
+
+#: inc/widgets/video/video.php:11
+msgid "A video player widget."
+msgstr ""
+
+#: inc/widgets/video/video.php:88
+msgid "Select logo image"
+msgstr ""
+
+#: inc/widgets/video/video.php:100
+msgid "Video URL"
+msgstr ""
+
+#: inc/widgets/video/video.php:101
+msgid ""
+"Use embed link for Youtube link or Vimeo. Ex: https://www.youtube."
+"com/embed/***, https://www.youtube.com/watch?v=***"
+msgstr ""
+
+#: wp-hotel-booking/search/v2/sort-by.php:27
+msgid "Filter"
+msgstr ""
+
+#: wp-hotel-booking/search/v2/sort-by.php:41
+msgid "Sort By :"
+msgstr ""
+
+#: elementor-addons/elements/tour/tpl/base.php:28,
+#: inc/widgets/hotel-room/tpl/style_02.php:124,
+#: inc/widgets/hotel-room/tpl/style_02.php:120,
+#: inc/widgets/hotel-room/tpl/style_02.php:116,
+#: inc/widgets/tour/tpl/base.php:27
+msgid "per night"
+msgstr ""
+
+#: inc/admin/installer/core/class-thim-plugin.php:409
+msgid "Active"
+msgstr ""
+
+#: inc/admin/installer/core/class-thim-plugin.php:410
+msgid "Inactive"
+msgstr ""
+
+#: inc/admin/installer/core/class-thim-plugin.php:411
+msgid "Not Installed"
+msgstr ""
+
+#: inc/widgets/hotel-room/tpl/style_02.php:159
+msgid "See Room"
+msgstr ""
+
+#: inc/widgets/info-sale/tpl/base.php:22, inc/widgets/video/tpl/style-1.php:13,
+#: inc/widgets/video/tpl/style-1.php:18
+msgid "IMG"
+msgstr ""
+
+#: inc/widgets/list-post/tpl/slider-1.php:68,
+#: inc/widgets/list-post/tpl/slider-2.php:61,
+#: inc/widgets/single-post/tpl/base.php:53
+msgid "By "
+msgstr ""
+
+#: inc/widgets/search-room/tpl/default.php:55
+msgid "Check-In"
+msgstr "Заезд"
+
+#: inc/widgets/search-room/tpl/default.php:64
+msgid "Check-Out"
+msgstr "Выезд"
+
+#: inc/widgets/search-room/tpl/default.php:73
+msgid "Guests"
+msgstr ""
+
+#: inc/widgets/search-room/tpl/default.php:120
+msgid "Rooms"
+msgstr ""
+
+#: inc/widgets/search-room/tpl/default.php:151
+msgid "Check"
+msgstr ""
+
+#: inc/widgets/search-room/tpl/default.php:151
+msgid "Availability"
+msgstr ""
+
+#: inc/widgets/video/tpl/default.php:17
+msgid "Watch the video"
+msgstr ""
