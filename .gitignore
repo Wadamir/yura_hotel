@@ -1,0 +1,19 @@
+# Ignore everything by default
+*
+
+# System files
+.DS_Store
+**/.DS_Store
+
+# Allow .gitignore itself
+!.gitignore
+
+# Allow README files
+!README.md
+
+/wp-content
+!/wp-content/*
+
+!/wp-content/languages/
+!/wp-content/languages/**
+
