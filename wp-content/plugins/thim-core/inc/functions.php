@@ -480,7 +480,7 @@ if (! function_exists('thim_core_breadcrumbs')) {
                 'thim_breadcrumb_defaults',
                 array(
                     'delimiter'   => '',
-                    'wrap_before' => '<ul class="breadcrumbs test" id="breadcrumbs">',
+                    'wrap_before' => '<ul class="breadcrumbs" id="breadcrumbs">',
                     'wrap_after'  => '</ul>',
                     'before'      => '<li>',
                     'after'       => '</li>',

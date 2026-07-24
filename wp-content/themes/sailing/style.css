@@ -22203,9 +22203,12 @@ body .elementor-widget-container #hotel_booking_room_hidden .hb-room-price .hb-t
 }
 
 #hotel_booking_room_hidden {
-    padding: 16px !important;
+    margin: 0;
+    padding: 24px;
+    /* padding: 16px !important; */
     --hb-background-section: var(--thim-color-white, #fff);
-    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.07)
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.07);
+    border-radius: 12px;
 }
 
 #hotel_booking_room_hidden .hb-booking-room-form-head {
@@ -22226,7 +22229,10 @@ body .elementor-widget-container #hotel_booking_room_hidden .hb-room-price .hb-t
 }
 
 #hotel_booking_room_hidden .hb-search-results-form-container {
-    row-gap: 20px
+
+    row-gap: 20px;
+
+    max-width: 100%;
 }
 
 #hotel_booking_room_hidden .hb-search-results-form-container .hb-booking-room-form-group {
@@ -29775,6 +29781,14 @@ input[type=submit],
 }
 
 @media (max-width:1200px) {
+
+    #main,
+    #sidebar {
+        width: 100%;
+        float: left;
+        clear: both
+    }
+
     .thim-widget-event .item-event .event-thumbnail {
         display: none
     }
@@ -37048,6 +37062,14 @@ body .room-container:has(.hotel-booking-rooms-search)>div:nth-child(2) {
     padding-top: 10px
 }
 
+.widget.widget_hb_widget_cart {
+    display: none;
+}
+
+.hotel_booking_mini_cart {
+    display: none;
+}
+
 .hotel_booking_mini_cart .hb_mini_cart_item {
     position: relative;
     border-bottom: 1px solid #eee;
@@ -37999,11 +38021,14 @@ body.thim-contact-popup-active #contact-form-registration {
 
 .single-hb_room .price {
     float: unset;
-    color: #ff0000
+    /* color: #ff0000 */
+    color: #000000;
 }
 
 .single-hb_room .hb-booking-room-form-head {
-    margin-bottom: 20px
+    margin-bottom: 20px;
+    margin: 0;
+    display: none;
 }
 
 .single-hb_room .price-single {
@@ -39526,7 +39551,7 @@ button.filter-close-btn {
 #hotel-booking-payment.hb-checkout-modern .hb-order-summary .hb-order-terms label a {
     color: var(--thim_body_primary_color, #ffb606);
     text-decoration: none;
-    padding-left: 1em;
+    padding-left: 0.5em;
 }
 
 #hotel-booking-payment.hb-checkout-modern .hb-order-summary .hb-order-terms label a:hover {
