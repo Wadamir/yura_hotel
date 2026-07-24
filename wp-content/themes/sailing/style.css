@@ -27346,6 +27346,8 @@ screen and (max-height:300px) {
 
 #sidebar .elementor-widget-thim-mini-cart-room,
 #sidebar .thim-widget-mini-cart-room {
+    display: none;
+
     border: 1px solid var(--thim_body_primary_color, #ffb606);
     padding: 25px 20px
 }
