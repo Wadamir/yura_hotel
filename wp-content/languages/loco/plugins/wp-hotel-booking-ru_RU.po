@@ -13,7 +13,7 @@ msgstr ""
 "Language: ru_RU\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10 >= 2 && "
 "n%10<=4 &&(n%100<10||n%100 >= 20)? 1 : 2);\n"
-"PO-Revision-Date: 2026-07-22 19:32+0000\n"
+"PO-Revision-Date: 2026-07-24 09:00+0000\n"
 "X-Generator: Loco https://localise.biz/\n"
 "X-Domain: wp-hotel-booking\n"
 "X-Loco-Version: 2.8.7; wp-7.0.2; php-8.3.30"
@@ -372,7 +372,7 @@ msgstr "Введите сумму депозита"
 #: includes/admin/metaboxes/rooms/class-wphb-admin-metabox-rooms.php:216
 #: includes/class-wphb-post-types.php:434
 msgid "Number of Rooms"
-msgstr "Кол-во комнат"
+msgstr "Кол-во номеров"
 
 #: includes/admin/metaboxes/rooms/class-wphb-admin-metabox-rooms.php:219
 msgid "Number of available rooms for booking"
@@ -1321,7 +1321,7 @@ msgstr "Разрешить оформление заказа гостями (б�
 #: includes/admin/settings/class-wphb-admin-setting-room.php:26
 #: templates/cart/cart.php:53 templates/emails/booking-details.php:21
 msgid "Room"
-msgstr "Комната"
+msgstr "Номер"
 
 #: includes/admin/settings/class-wphb-admin-setting-room.php:39
 msgid "Catalog Options"
@@ -1374,7 +1374,7 @@ msgstr "Показывать рейтинг"
 
 #: includes/admin/settings/class-wphb-admin-setting-room.php:96
 msgid "Room Options"
-msgstr "Настройки комнаты"
+msgstr "Опции номера"
 
 #: includes/admin/settings/class-wphb-admin-setting-room.php:97
 msgid ""
@@ -1757,7 +1757,7 @@ msgstr "Элемент корзины не существует."
 
 #: includes/class-wphb-ajax.php:635
 msgid "Room not found."
-msgstr "Комната не найдена."
+msgstr "Номер не найден."
 
 #: includes/class-wphb-ajax.php:644
 msgid "Please select check in date and checkout date."
@@ -2094,7 +2094,7 @@ msgstr "Номера"
 #: includes/class-wphb-post-types.php:656
 msgctxt "post type singular name"
 msgid "Room"
-msgstr "Комната"
+msgstr "Номер"
 
 #: includes/class-wphb-post-types.php:658
 #: includes/class-wphb-post-types.php:711
@@ -2104,7 +2104,7 @@ msgstr "Родительский элемент:"
 
 #: includes/class-wphb-post-types.php:660
 msgid "View Room"
-msgstr "Номер с видом"
+msgstr "Посмотреть номер"
 
 #: includes/class-wphb-post-types.php:661
 #: includes/class-wphb-post-types.php:662
@@ -2113,16 +2113,16 @@ msgstr "Добавить новый номер"
 
 #: includes/class-wphb-post-types.php:663
 msgid "Edit Room"
-msgstr "Редактировать комнату"
+msgstr "Редактировать номер"
 
 #: includes/class-wphb-post-types.php:664
 msgid "Update Room"
-msgstr "Обновление комнаты"
+msgstr "Обновление номера"
 
 #: includes/class-wphb-post-types.php:665
 #: includes/elementor/widgets/global/search-room.php:27
 msgid "Search Room"
-msgstr "Поиск комнаты"
+msgstr "Поиск номера"
 
 #: includes/class-wphb-post-types.php:666
 #: includes/TemplateHooks/ArchiveRoomTemplate.php:90
@@ -2136,7 +2136,7 @@ msgstr "Номер не найден в корзине"
 #: includes/class-wphb-post-types.php:691
 msgctxt "URL slug"
 msgid "room"
-msgstr "комната"
+msgstr "room"
 
 #: includes/class-wphb-post-types.php:708
 msgctxt "post type general name"
