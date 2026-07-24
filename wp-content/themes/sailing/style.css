@@ -39525,7 +39525,8 @@ button.filter-close-btn {
 
 #hotel-booking-payment.hb-checkout-modern .hb-order-summary .hb-order-terms label a {
     color: var(--thim_body_primary_color, #ffb606);
-    text-decoration: none
+    text-decoration: none;
+    padding-left: 1em;
 }
 
 #hotel-booking-payment.hb-checkout-modern .hb-order-summary .hb-order-terms label a:hover {
